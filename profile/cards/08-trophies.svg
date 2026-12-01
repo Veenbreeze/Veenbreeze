@@ -25,7 +25,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <!-- Base -->
           <rect x="52" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
           <!-- Rank text -->
-          <text x="80" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">371</text>
+          <text x="80" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">372</text>
           <!-- Label -->
           <text x="80" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Commits</text>
           <!-- Progress bar -->

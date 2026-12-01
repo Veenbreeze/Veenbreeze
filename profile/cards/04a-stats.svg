@@ -21,7 +21,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <animate attributeName="width" values="0;350" dur="1.5s"
             begin="0.0s" fill="freeze"/>
         </rect>
-        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">371</text>
+        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">372</text>
 
         <text x="30" y="118" font-family="monospace" font-size="13" fill="#A29C94">PRs</text>
         <rect x="95" y="104" width="0" height="20" rx="4" fill="#FFD45C">
@@ -42,10 +42,10 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
         <text x="30" y="210" font-family="monospace" font-size="13" fill="#A29C94">Stars</text>
         <rect x="95" y="196" width="0" height="20" rx="4" fill="#FF9EB1">
           
-          <animate attributeName="width" values="0;16" dur="1.5s"
+          <animate attributeName="width" values="0;15" dur="1.5s"
             begin="0.6000000000000001s" fill="freeze"/>
         </rect>
-        <text x="119" y="210" font-family="monospace" font-size="13" fill="#F3EEE6">17</text>
+        <text x="118" y="210" font-family="monospace" font-size="13" fill="#F3EEE6">17</text>
 
         <text x="30" y="256" font-family="monospace" font-size="13" fill="#A29C94">Repos</text>
         <rect x="95" y="242" width="0" height="20" rx="4" fill="#FF8A3D">

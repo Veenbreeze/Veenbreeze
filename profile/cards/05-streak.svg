@@ -16,7 +16,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
     <text x="640" y="35" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Contribution Streak</text>
         
         <text x="213" y="110" font-family="monospace" font-size="32"
-          font-weight="bold" fill="#8FD694" text-anchor="middle">471</text>
+          font-weight="bold" fill="#8FD694" text-anchor="middle">472</text>
         <text x="213" y="175" font-family="monospace" font-size="14" fill="#F3EEE6" text-anchor="middle">Total Contributions</text>
         <text x="213" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">This year</text>
 
