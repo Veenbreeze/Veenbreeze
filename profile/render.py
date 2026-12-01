@@ -5,9 +5,9 @@ For: Veenbreeze (Victor_io)
 Generates animated SVG cards into profile/cards/
 """
 
-import os, sys, json, math, base64, hashlib, urllib.request, urllib.parse
+import os, json, math, random, re, base64, urllib.request
 from pathlib import Path
-from io import BytesIO
+from html.parser import HTMLParser
 
 # ── Config ─────────────────────────────────────────────────────────────────
 USERNAME   = "Veenbreeze"
@@ -43,13 +43,13 @@ PROJECTS = [
 ]
 
 LINKS = [
-    {"label":"GitHub",    "url":f"https://github.com/{USERNAME}",           "icon":"github"},
-    {"label":"Portfolio", "url":PORTFOLIO,                                   "icon":"firefox"},
-    {"label":"LinkedIn",  "url":"https://linkedin.com/in/veenbreeze",        "icon":"linkedin"},
-    {"label":"LeetCode",  "url":"https://leetcode.com/veenbreeze",           "icon":"leetcode"},
-    {"label":"Email",     "url":"mailto:victor@veenbreeze.dev",              "icon":"gmail"},
-    {"label":"Instagram", "url":"https://instagram.com/veenbreeze_17",       "icon":"instagram"},
-    {"label":"TikTok",    "url":"https://tiktok.com/@veenbreeze_17",         "icon":"tiktok"},
+    {"label":"GitHub",        "url":f"https://github.com/{USERNAME}", "icon":"github"},
+    {"label":"Repositories",  "url":f"https://github.com/{USERNAME}?tab=repositories", "icon":"github"},
+    {"label":"Website",       "url":WEBSITE, "icon":"firefox"},
+    {"label":"Portfolio",     "url":PORTFOLIO, "icon":"firefox"},
+    {"label":"Roadmap",       "url":"https://code-roadmap-five.vercel.app/", "icon":"firefox"},
+    {"label":"Instagram",     "url":"https://instagram.com/veenbreeze_17", "icon":"instagram"},
+    {"label":"TikTok",        "url":"https://tiktok.com/@veenbreeze_17", "icon":"tiktok"},
 ]
 
 STATIC = os.environ.get("STATIC", "0") == "1"
@@ -68,6 +68,7 @@ BLUSH    = "#FF9EB1"
 ROOT   = Path(__file__).parent
 CARDS  = ROOT / "cards"
 ICONS  = ROOT / "icons.json"
+FONT_DIR = ROOT / "assets" / "fonts"
 CARDS.mkdir(exist_ok=True)
 
 # ── GitHub API ─────────────────────────────────────────────────────────────
@@ -75,6 +76,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN","")
 
 def gh_query(query: str) -> dict:
     if not TOKEN:
+        print("GITHUB_TOKEN is not set; using explicitly labelled sample data.")
         return {}
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -83,7 +85,10 @@ def gh_query(query: str) -> dict:
     )
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
-            return json.loads(r.read())
+            result = json.loads(r.read())
+        if result.get("errors"):
+            print(f"GitHub GraphQL errors: {result['errors']}")
+        return result
     except Exception as e:
         print(f"GraphQL error: {e}")
         return {}
@@ -98,7 +103,8 @@ def gh_rest(path: str) -> dict:
     try:
         with urllib.request.urlopen(req, timeout=15) as r:
             return json.loads(r.read())
-    except Exception:
+    except Exception as e:
+        print(f"GitHub REST error for {path}: {e}")
         return {}
 
 def fetch_data() -> dict:
@@ -108,7 +114,12 @@ def fetch_data() -> dict:
         name followers{{totalCount}} following{{totalCount}}
         repositories(first:100, ownerAffiliations:[OWNER]) {{
           totalCount
-          nodes {{ stargazerCount primaryLanguage{{name}} }}
+          nodes {{
+            stargazerCount
+            languages(first:20, orderBy:{{field:SIZE, direction:DESC}}) {{
+              edges {{ size node {{ name }} }}
+            }}
+          }}
         }}
         contributionsCollection {{
           totalCommitContributions
@@ -130,7 +141,7 @@ def fetch_data() -> dict:
     u = raw.get("data", {}).get("user", {}) if raw else {}
     if not u:
         # Sample / fallback data
-        return {
+        sample = {
             "name": FULL_NAME,
             "followers": 24,
             "following": 27,
@@ -144,20 +155,25 @@ def fetch_data() -> dict:
             "yearly_contributions": 320,
             "calendar": sample_calendar(),
             "languages": {"TypeScript":45,"Python":28,"PHP":15,"JavaScript":8,"Other":4},
+            "sample_data": True,
         }
+        sample.update(fetch_achievements())
+        return sample
     cc = u.get("contributionsCollection", {})
     cal = cc.get("contributionCalendar", {})
     repos = u.get("repositories", {}).get("nodes", [])
     stars = sum(r.get("stargazerCount", 0) for r in repos)
     langs: dict[str,int] = {}
     for r in repos:
-        pl = r.get("primaryLanguage")
-        if pl:
-            langs[pl["name"]] = langs.get(pl["name"], 0) + 1
+        for edge in r.get("languages", {}).get("edges", []):
+            language = edge.get("node", {}).get("name")
+            size = edge.get("size", 0)
+            if language and isinstance(size, int):
+                langs[language] = langs.get(language, 0) + size
     import datetime
     created = u.get("createdAt","2022-01-01")[:4]
     years = max(1, datetime.datetime.now().year - int(created))
-    return {
+    result = {
         "name": u.get("name") or FULL_NAME,
         "followers": u.get("followers",{}).get("totalCount",0),
         "following": u.get("following",{}).get("totalCount",0),
@@ -171,21 +187,67 @@ def fetch_data() -> dict:
         "yearly_contributions": cal.get("totalContributions",0),
         "calendar": cal.get("weeks",[]),
         "languages": langs,
+        "sample_data": False,
     }
+    result.update(fetch_achievements())
+    return result
 
 def sample_calendar():
-    import datetime, random
+    import datetime
     weeks = []
     today = datetime.date.today()
-    start = today - datetime.timedelta(weeks=52)
+    start = today - datetime.timedelta(days=today.weekday(), weeks=52)
+    rng = random.Random(171261230)
     for w in range(53):
         days = []
         for d in range(7):
             dt = start + datetime.timedelta(weeks=w, days=d)
-            cnt = random.choices([0,1,2,4,6,9],[40,20,15,12,8,5])[0]
+            cnt = rng.choices([0,1,2,4,6,9],[40,20,15,12,8,5])[0] if dt <= today else 0
             days.append({"contributionCount": cnt, "date": str(dt), "weekday": d})
         weeks.append({"contributionDays": days})
     return weeks
+
+def fetch_achievements() -> dict:
+    class AchievementParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.values = []
+
+        def handle_starttag(self, tag, attrs):
+            for key, value in attrs:
+                if key in {"alt", "title", "aria-label", "data-testid"} and value:
+                    self.values.append(value)
+
+        def handle_data(self, data):
+            if data.strip():
+                self.values.append(data.strip())
+
+    url = f"https://github.com/{USERNAME}?tab=achievements"
+    request = urllib.request.Request(url, headers={"User-Agent": "Veenbreeze-profile-card-renderer"})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            parser = AchievementParser()
+            parser.feed(response.read().decode("utf-8", errors="replace"))
+    except Exception as error:
+        print(f"Could not fetch GitHub achievements: {error}")
+        return {"achievements": [], "achievements_available": False}
+
+    known_names = (
+        "Pair Extraordinaire", "Quickdraw", "YOLO", "Pull Shark",
+        "Galaxy Brain", "Starstruck", "Public Sponsor", "Mars 2020",
+    )
+    page_text = " ".join(parser.values)
+    achievements = []
+    for name in known_names:
+        match = re.search(
+            rf"{re.escape(name)}(?:[^A-Za-z0-9]{{0,20}}(?:x|tier\s*)?(\d+))?",
+            page_text,
+            re.IGNORECASE,
+        )
+        if match:
+            tier = f"x{match.group(1)}" if match.group(1) else None
+            achievements.append({"name": name, "tier": tier})
+    return {"achievements": achievements, "achievements_available": True}
 
 # ── Icon loading ───────────────────────────────────────────────────────────
 def load_icons() -> dict:
@@ -220,6 +282,20 @@ ICON_DATA = load_icons()
 def get_icon_path(name: str) -> str:
     return ICON_DATA.get(name, ICON_DATA.get("github",""))
 
+def embedded_font(filename: str, family: str, weight: int) -> str:
+    encoded = base64.b64encode((FONT_DIR / filename).read_bytes()).decode("ascii")
+    return (
+        f"@font-face{{font-family:'{family}';font-style:normal;font-weight:{weight};"
+        f"src:url(data:font/woff2;base64,{encoded}) format('woff2');}}"
+    )
+
+FONT_CSS = "\n".join((
+    embedded_font("fragment-mono-latin-400-normal.woff2", "Fragment Mono", 400),
+    embedded_font("bricolage-grotesque-latin-800-normal.woff2", "Bricolage Grotesque", 800),
+    "text{font-family:'Fragment Mono',monospace}"
+    ".display{font-family:'Bricolage Grotesque','Arial Black',sans-serif}"
+))
+
 # ── Color heat scale ───────────────────────────────────────────────────────
 HEAT = ["#1C1E22","#2E4429","#4C7A38","#8FD694","#FFD45C","#FF8A3D"]
 
@@ -232,13 +308,14 @@ def heat_color(count: int) -> str:
     return HEAT[5]
 
 # ── SVG helpers ─────────────────────────────────────────────────────────────
-RM = """@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}"""
+RM = """@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}animate,animateMotion,animateTransform,set{display:none!important}}"""
 
 def card_wrap(w: int, h: int, content: str, extra_defs: str = "") -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
   width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">
   <defs>
     <style>
+      {FONT_CSS}
       {RM}
     </style>
     {extra_defs}
@@ -253,7 +330,7 @@ def esc(s: str) -> str:
 def write_card(name: str, svg: str):
     path = CARDS / f"{name}.svg"
     path.write_text(svg, encoding="utf-8")
-    print(f"  ✓ {name}.svg")
+    print(f"  OK {name}.svg")
 
 # ══════════════════════════════════════════════════════════════════════════════
 # CARD 1 — HEADER
@@ -265,6 +342,7 @@ def card_header(data: dict):
     repos     = data.get("repos", 43)
     yearly    = data.get("yearly_contributions", 320)
     name      = data.get("name", FULL_NAME)
+    sample_data = data.get("sample_data", False)
 
     # Avatar area (left side)
     ax, ay = 170, 170  # center of avatar circle
@@ -341,7 +419,7 @@ def card_header(data: dict):
         begin = i * per_role
         role_anims.append(f"""
         <text id="role{i}" x="{rx}" y="145" font-family="monospace" font-size="18"
-          fill="{TANG}" opacity="0">
+          fill="{TANG}" opacity="{'1' if STATIC and i == 0 else '0'}">
           {esc(role)}<tspan fill="{TANG}" opacity="1">▌</tspan>
           {"" if STATIC else f'''
           <animate attributeName="opacity" values="0;1;1;0"
@@ -359,8 +437,8 @@ def card_header(data: dict):
     for i, (val, label) in enumerate(stats):
         sx = rx + i * 185
         stat_els.append(f"""
-        <text x="{sx}" y="230" font-family="monospace" font-size="26" font-weight="bold" fill="{TEXT}">{esc(val)}</text>
-        <text x="{sx}" y="250" font-family="monospace" font-size="13" fill="{MUTED}">{esc(label)}</text>""")
+        <text x="{sx}" y="252" font-family="monospace" font-size="26" font-weight="bold" fill="{TEXT}">{esc(val)}</text>
+        <text x="{sx}" y="272" font-family="monospace" font-size="13" fill="{MUTED}">{esc(label)}</text>""")
 
     # Scan sweep animation
     sweep = "" if STATIC else f"""
@@ -398,6 +476,7 @@ def card_header(data: dict):
     <image href="{esc(avatar_href)}" x="{ax-96}" y="{ay-96}"
       width="192" height="192" clip-path="url(#avatar_clip)"/>
     {sweep}
+    {f'    <text x="{rx}" y="328" font-family="monospace" font-size="12" fill="{BUTTER}">SAMPLE DATA · set GITHUB_TOKEN for live metrics</text>' if sample_data else ''}
 
     <!-- Status bubble -->
     <circle cx="{status_x}" cy="{status_y}" r="10" fill="{BG}" stroke="{BORDER}" stroke-width="1.5"/>
@@ -410,22 +489,22 @@ def card_header(data: dict):
 
     <!-- Right side: terminal header -->
     <text x="{rx}" y="70" font-family="monospace" font-size="13" fill="{MUTED}">~/github $ whoami</text>
-    <text x="{rx}" y="110" font-family="'Arial Black',sans-serif" font-size="52" font-weight="800" fill="{TEXT}">{esc(name)}</text>
+    <text class="display" x="{rx}" y="110" font-family="'Arial Black',sans-serif" font-size="52" font-weight="800" fill="{TEXT}">{esc(name)}</text>
 
     <!-- Role typewriter -->
     {"".join(role_anims)}
 
     <!-- Info lines -->
-    <text x="{rx}" y="185" font-family="monospace" font-size="14" fill="{MUTED}">📍 {esc(LOCATION)}</text>
-    <text x="{rx}" y="205" font-family="monospace" font-size="14" fill="{MUTED}">🎓 {esc(COLLEGE)}</text>
-    <text x="{rx}" y="225" font-family="monospace" font-size="14" fill="{MUTED}">🌱 {esc(LEARNING)}</text>
+    <text x="{rx}" y="170" font-family="monospace" font-size="14" fill="{MUTED}">📍 {esc(LOCATION)}</text>
+    <text x="{rx}" y="190" font-family="monospace" font-size="14" fill="{MUTED}">🎓 {esc(COLLEGE)}</text>
+    <text x="{rx}" y="210" font-family="monospace" font-size="14" fill="{MUTED}">🌱 {esc(LEARNING)}</text>
 
     <!-- Stats row -->
     {"".join(stat_els)}
 
     <!-- Profile views badge -->
     <image href="https://komarev.com/ghpvc/?username={USERNAME}&amp;color=FF8A3D&amp;style=flat-square&amp;label=profile+views"
-      x="{rx}" y="270" height="22"/>
+      x="{rx}" y="289" height="22"/>
     """
 
     write_card("01-header", card_wrap(W, H, content))
@@ -499,7 +578,7 @@ def card_tech_stack():
          "cx":220, "cy":200, "rx":160, "ry":55, "tilt":-12},
         {"title":"Frameworks",   "color":BUTTER, "items":["react","django","nodejs","nextjs","fastapi","tailwindcss"][:6],
          "cx":640, "cy":190, "rx":160, "ry":55, "tilt":0},
-        {"title":"Tools & Cloud","color":SAGE,   "items":["docker","git","postgresql","redis","linux","aws"][:6],
+        {"title":"Tools & Cloud","color":SAGE,   "items":["docker","git","postgresql","redis","linux","vercel"][:6],
          "cx":1060,"cy":200, "rx":160, "ry":55, "tilt":12},
     ]
 
@@ -590,13 +669,20 @@ def card_stats(data: dict):
 
         items.append(f"""
         <text x="{bx}" y="{by+22}" font-family="monospace" font-size="13" fill="{MUTED}">{esc(label)}</text>
-        <rect x="{bx+65}" y="{by+8}" width="0" height="{BAR_H-16}" rx="4" fill="{col}">
+        <rect x="{bx+65}" y="{by+8}" width="{bar_w if STATIC else 0}" height="{BAR_H-16}" rx="4" fill="{col}">
           {grow}
         </rect>
         <text x="{bx+65+bar_w+8}" y="{by+22}" font-family="monospace" font-size="13" fill="{TEXT}">{val}</text>""")
 
     # Rank coin
-    rank = "A+"
+    score = commits + prs * 20 + issues * 5 + stars * 25 + repos * 10
+    rank = next(
+        (grade for minimum, grade in (
+            (10000, "S"), (5000, "A+"), (2500, "A"),
+            (1200, "A-"), (500, "B+"), (0, "B"),
+        ) if score >= minimum),
+        "B",
+    )
     coin_x, coin_y = 530, 160
     flip = "" if STATIC else f"""
       <animateTransform attributeName="transform" type="scale"
@@ -629,12 +715,21 @@ def card_stats(data: dict):
 # ══════════════════════════════════════════════════════════════════════════════
 def card_languages(data: dict):
     W, H = 630, 320
-    langs = data.get("languages", {"TypeScript":45,"Python":28,"PHP":15,"JavaScript":8,"Other":4})
+    langs = data.get("languages", {})
     if not langs:
-        langs = {"TypeScript":45,"Python":28,"PHP":15,"JavaScript":8,"Other":4}
+        content = f"""
+        <text x="315" y="30" font-family="monospace" font-size="16" font-weight="bold"
+          fill="{TEXT}" text-anchor="middle">Most Used Languages</text>
+        <text x="315" y="170" font-family="monospace" font-size="14"
+          fill="{MUTED}" text-anchor="middle">Language data unavailable</text>"""
+        write_card("04b-languages", card_wrap(W, H, content))
+        return
 
     # Normalize to top 6
     total = sum(langs.values())
+    if total <= 0:
+        write_card("04b-languages", card_wrap(W, H, '<text x="315" y="170" text-anchor="middle">Language data unavailable</text>'))
+        return
     top6 = sorted(langs.items(), key=lambda x: x[1], reverse=True)[:6]
     colors = [TANG, BUTTER, SAGE, BLUSH, "#A29C94", "#6B8FA3"]
 
@@ -661,7 +756,7 @@ def card_languages(data: dict):
 
         anim_appear = "" if STATIC else f"""
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="{i*0.3}s" fill="freeze"/>"""
-        segments.append(f'<path d="{esc(d)}" fill="{colors[i]}" opacity="0">{anim_appear}</path>')
+        segments.append(f'<path d="{esc(d)}" fill="{colors[i]}" opacity="{1 if STATIC else 0}">{anim_appear}</path>')
         angle += sweep
 
     # Legend
@@ -690,7 +785,7 @@ def card_languages(data: dict):
 def card_streak(data: dict):
     W, H = 1280, 220
     calendar = data.get("calendar", [])
-    total_contrib = data.get("yearly_contributions", 320)
+    total_contrib = data.get("yearly_contributions", 0)
 
     # Calculate streak from calendar
     all_days = []
@@ -698,6 +793,15 @@ def card_streak(data: dict):
         for d in w.get("contributionDays", []):
             all_days.append(d)
     all_days.sort(key=lambda d: d.get("date",""))
+
+    import datetime
+    today = datetime.date.today()
+    current_days = [
+        day for day in all_days
+        if day.get("date") and datetime.date.fromisoformat(day["date"]) <= today
+    ]
+    if current_days and current_days[-1].get("date") == str(today) and current_days[-1].get("contributionCount", 0) == 0:
+        current_days.pop()
 
     current_streak = 0
     longest_streak = 0
@@ -707,15 +811,15 @@ def card_streak(data: dict):
     longest_end = ""
     start = ""
 
-    for d in reversed(all_days):
+    for d in reversed(current_days):
         if d.get("contributionCount", 0) > 0:
             cur += 1
             if cur == 1:
                 streak_start = d.get("date","")
         else:
-            if cur > current_streak:
-                current_streak = cur
-            cur = 0
+            current_streak = cur
+            break
+    current_streak = max(current_streak, cur)
 
     cur = 0
     start = ""
@@ -732,10 +836,10 @@ def card_streak(data: dict):
             cur = 0
 
     if not longest_start:
-        longest_start = "2024-01-01"
-        longest_end = "2024-01-15"
-        longest_streak = max(longest_streak, 15)
-        current_streak = max(current_streak, 7)
+        longest_start = "—"
+        longest_end = "—"
+    if not streak_start:
+        streak_start = "—"
 
     # Flame animation
     flame_anim = "" if STATIC else """
@@ -747,8 +851,8 @@ def card_streak(data: dict):
 
     items = [
         {"label":"Total Contributions", "val":str(total_contrib), "sub":"This year", "col":SAGE, "x":213},
-        {"label":"Current Streak",      "val":f"{current_streak} days", "sub":f"Since {streak_start}", "col":TANG, "x":640, "flame":True},
-        {"label":"Longest Streak",      "val":f"{longest_streak} days", "sub":f"{longest_start} → {longest_end}", "col":BUTTER, "x":1067},
+        {"label":"Current Streak",      "val":f"{current_streak} {'day' if current_streak == 1 else 'days'}", "sub":f"Since {streak_start}", "col":TANG, "x":640, "flame":True},
+        {"label":"Longest Streak",      "val":f"{longest_streak} {'day' if longest_streak == 1 else 'days'}", "sub":f"{longest_start} → {longest_end}", "col":BUTTER, "x":1067},
     ]
 
     els = []
@@ -839,8 +943,9 @@ def card_tetris(data: dict):
             # Tetris drop animation
             drop_anim = "" if STATIC else f"""
               <animateTransform attributeName="transform" type="translate"
-                values="0,-{cy+CELL};0,0" dur="0.4s"
-                begin="{wi * 0.08:.2f}s" fill="freeze"/>"""
+                values="0,-{cy+CELL};0,0;0,4;0,0;0,0;0,{H};0,-{cy+CELL}"
+                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
+                dur="16s" begin="{wi * 0.08:.2f}s" repeatCount="indefinite"/>"""
 
             cells.append(f"""
             <rect x="{cx}" y="{cy}" width="{CELL}" height="{CELL}" rx="2" fill="{col}">
@@ -903,6 +1008,7 @@ def card_tetris(data: dict):
         values="0,0;{gw},0;0,0" dur="16s" repeatCount="indefinite"/>"""
 
     crane = f"""
+    <line x1="{ox}" y1="28" x2="{ox+gw}" y2="28" stroke="{BORDER}" stroke-width="4"/>
     <g transform="translate({ox-10},0)">
       {crane_anim}
       <rect x="0" y="30" width="{CELL+8}" height="8" rx="2" fill="{BUTTER}"/>
@@ -910,10 +1016,20 @@ def card_tetris(data: dict):
       <rect x="-2" y="{oy-14}" width="{CELL+12}" height="10" rx="3" fill="{TANG}"/>
     </g>"""
 
-    title = f'<text x="640" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="{TEXT}" text-anchor="middle">Contribution Tetris — 2024</text>'
-
-    content = title + "\n".join(month_labels + week_labels + cells) + tooltip + crane + "\n".join(legend)
-    write_card("06-tetris", card_wrap(W, H, content))
+    import datetime
+    title = f'<text x="640" y="20" font-family="monospace" font-size="16" font-weight="bold" fill="{TEXT}" text-anchor="middle">Contribution Tetris — {datetime.date.today().year}</text>'
+    sweep = "" if STATIC else f"""
+    <rect x="{ox-gw}" y="{oy}" width="{gw}" height="{gh}" fill="url(#grid_sweep)" opacity="0.15">
+      <animate attributeName="x" values="{ox-gw};{ox+gw}" dur="16s" repeatCount="indefinite"/>
+    </rect>"""
+    defs = f"""
+    <linearGradient id="grid_sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="white" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="white" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>"""
+    content = title + "\n".join(month_labels + week_labels + cells) + sweep + tooltip + crane + "\n".join(legend)
+    write_card("06-tetris", card_wrap(W, H, content, defs))
 
 # ══════════════════════════════════════════════════════════════════════════════
 # CARD 7 — 3D ACTIVITY RIBBON
@@ -931,8 +1047,13 @@ def card_activity(data: dict):
     days60 = all_days[-60:] if len(all_days) >= 60 else all_days
 
     if not days60:
-        import random
-        days60 = [{"contributionCount": random.randint(0,15), "date":f"2024-{i//30+1:02d}-{i%30+1:02d}"} for i in range(60)]
+        content = f"""
+        <text x="640" y="30" font-family="monospace" font-size="16" font-weight="bold"
+          fill="{TEXT}" text-anchor="middle">Contribution Activity · Last 60 Days</text>
+        <text x="640" y="150" font-family="monospace" font-size="14"
+          fill="{MUTED}" text-anchor="middle">Contribution activity unavailable</text>"""
+        write_card("07-activity", card_wrap(W, H, content))
+        return
 
     max_c = max(d.get("contributionCount",0) for d in days60) or 1
 
@@ -1110,22 +1231,35 @@ def card_trophies(data: dict):
 # ══════════════════════════════════════════════════════════════════════════════
 # CARD 9 — ACHIEVEMENTS
 # ══════════════════════════════════════════════════════════════════════════════
-def card_achievements():
+def card_achievements(data: dict):
     W, H = 1280, 220
-    achievements = [
-        {"name":"Pair Extraordinaire", "icon":"🤝", "tier":None,  "col":SAGE},
-        {"name":"Quickdraw",           "icon":"⚡", "tier":None,  "col":BUTTER},
-        {"name":"YOLO",                "icon":"🎲", "tier":None,  "col":BLUSH},
-        {"name":"Pull Shark",          "icon":"🦈", "tier":"x2",  "col":TANG},
-    ]
+    colors = [SAGE, BUTTER, BLUSH, TANG, "#D7B5F8", "#F5AA68", "#F68E8E", "#9FC8E8"]
+    achievements = data.get("achievements", [])
+    glyphs = {
+        "Pair Extraordinaire": '<circle cx="12" cy="14" r="7"/><circle cx="23" cy="14" r="7"/><path d="M12 14h11"/>',
+        "Quickdraw": '<path d="M19 2 7 15h8l-2 9 12-14h-8z"/>',
+        "YOLO": '<rect x="5" y="5" width="22" height="22" rx="4"/><circle cx="11" cy="11" r="1" fill="#0F1012"/><circle cx="21" cy="21" r="1" fill="#0F1012"/>',
+        "Pull Shark": '<path d="M3 19 14 7l4 5 9-3-7 11H3z"/><path d="m18 12 4 2-3 1"/>',
+        "Galaxy Brain": '<path d="M8 24a5 5 0 0 1-1-9 7 7 0 0 1 13-4 5 5 0 0 1 2 9v4z"/><path d="M11 14h2l-1 3h3l-2 4"/>',
+        "Starstruck": '<path d="m16 3 4 9 10 1-8 7 2 10-8-5-8 5 2-10-8-7 10-1z"/>',
+        "Public Sponsor": '<path d="M16 28 5 18C-2 10 8 2 16 10c8-8 18 0 11 8z"/>',
+        "Mars 2020": '<circle cx="16" cy="16" r="6"/><ellipse cx="16" cy="16" rx="14" ry="6" transform="rotate(-35 16 16)"/><circle cx="27" cy="8" r="2"/>',
+    }
+
+    if not data.get("achievements_available", False):
+        notice = "Achievement data could not be fetched"
+    elif not achievements:
+        notice = "No public achievements detected"
+    else:
+        notice = ""
 
     items = []
     n = len(achievements)
-    spacing = W // (n + 1)
+    spacing = W // (n + 1) if n else 0
 
     for i, ach in enumerate(achievements):
         x = spacing * (i + 1)
-        col = ach["col"]
+        col = colors[i % len(colors)]
 
         # Hexagon badge
         hex_pts = " ".join(
@@ -1152,14 +1286,16 @@ def card_achievements():
         <g>
           <polygon points="{hex_pts}" fill="{BG}" stroke="{col}" stroke-width="3"/>
           <polygon points="{hex_pts}" fill="{col}" opacity="0.1"/>
-          <text x="{x}" y="98" font-size="28" text-anchor="middle">{ach['icon']}</text>
+          <g transform="translate({x-16},74)" fill="none" stroke="{col}" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">{glyphs.get(ach['name'], '<circle cx="16" cy="16" r="10"/>')}</g>
           {tier_chip}
           <text x="{x}" y="160" font-family="monospace" font-size="13" fill="{TEXT}" text-anchor="middle">{esc(ach['name'])}</text>
           {spin_in}
         </g>""")
 
     title = f'<text x="640" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="{TEXT}" text-anchor="middle">GitHub Achievements</text>'
-    write_card("09-achievements", card_wrap(W, H, title + "\n".join(items)))
+    message = f'<text x="640" y="130" font-family="monospace" font-size="14" fill="{MUTED}" text-anchor="middle">{esc(notice)}</text>' if notice else ""
+    write_card("09-achievements", card_wrap(W, H, title + message + "\n".join(items)))
 
 # ══════════════════════════════════════════════════════════════════════════════
 # CARD 10 — COMPETITIVE PROGRAMMING (4 half-ish cards in one)
@@ -1167,10 +1303,10 @@ def card_achievements():
 def card_competitive():
     W, H = 1280, 220
     platforms = [
-        {"name":"LeetCode",      "icon":"leetcode",  "color":TANG,   "stats":"Problems: 120+", "progress":0.4},
-        {"name":"CodeChef",      "icon":"github",    "color":BLUSH,  "stats":"Rating: 1500+", "progress":0.5},
-        {"name":"GeeksforGeeks", "icon":"python",    "color":SAGE,   "stats":"Score: 800+",   "progress":0.6},
-        {"name":"HackerRank",    "icon":"github",    "color":BUTTER, "stats":"5★ Python",     "progress":0.8},
+        {"name":"LeetCode",      "icon":"leetcode",     "url":"https://leetcode.com/", "color":TANG},
+        {"name":"CodeChef",      "icon":"codechef",     "url":"https://www.codechef.com/", "color":BLUSH},
+        {"name":"GeeksforGeeks", "icon":"geeksforgeeks","url":"https://www.geeksforgeeks.org/", "color":SAGE},
+        {"name":"HackerRank",    "icon":"hackerrank",   "url":"https://www.hackerrank.com/", "color":BUTTER},
     ]
 
     items = []
@@ -1189,10 +1325,8 @@ def card_competitive():
           <animateTransform attributeName="transform" type="translate"
             values="0,0;0,-6;0,0" dur="3s" begin="{i*0.4}s" repeatCount="indefinite"/>"""
 
-        prog_w = int(p["progress"] * (card_w - 40))
-
         items.append(f"""
-        <g>
+        <a href="{esc(p['url'])}" target="_blank">
           <rect x="{x+4}" y="4" width="{card_w-8}" height="{H-8}" rx="14" fill="{col}" opacity="0.9"/>
           <!-- Faded logo watermark -->
           <g transform="translate({x+card_w//2-40},{H//2-40}) scale(3.33)" opacity="0.12">
@@ -1204,11 +1338,9 @@ def card_competitive():
             <text x="{x+card_w//2}" y="80" font-family="monospace" font-size="20" font-weight="bold"
               fill="{BG}" text-anchor="middle">{esc(p['name'])}</text>
             <text x="{x+card_w//2}" y="108" font-family="monospace" font-size="14"
-              fill="{BG}" text-anchor="middle" opacity="0.8">{esc(p['stats'])}</text>
+              fill="{BG}" text-anchor="middle" opacity="0.8">Profile stats not configured</text>
           </g>
-          <!-- Progress bar -->
-          <rect x="{x+20}" y="{H-45}" width="{card_w-40}" height="8" rx="4" fill="{BG}" opacity="0.3"/>
-          <rect x="{x+20}" y="{H-45}" width="{prog_w}" height="8" rx="4" fill="{BG}" opacity="0.8"/>
+          <line x1="{x+20}" y1="{H-32}" x2="{x+card_w-20}" y2="{H-32}" stroke="{BG}" stroke-width="2" opacity="0.45"/>
           <defs>
             <linearGradient id="shine_{i}" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stop-color="white" stop-opacity="0"/>
@@ -1216,7 +1348,7 @@ def card_competitive():
               <stop offset="100%" stop-color="white" stop-opacity="0"/>
             </linearGradient>
           </defs>
-        </g>""")
+        </a>""")
 
     title = f'<text x="640" y="-5" display="none"/>'  # no title needed, cards speak
     write_card("10-competitive", card_wrap(W, H, "\n".join(items)))
@@ -1293,7 +1425,7 @@ def card_links():
       <animate attributeName="opacity" values="0;1" dur="2s" fill="freeze"/>"""
 
     footer = f"""
-    <text x="640" y="162" font-family="monospace" font-size="14" fill="{MUTED}" text-anchor="middle" opacity="0">
+    <text x="640" y="162" font-family="monospace" font-size="14" fill="{MUTED}" text-anchor="middle" opacity="{1 if STATIC else 0}">
       {esc(footer_text)}
       {footer_anim}
     </text>"""
@@ -1347,7 +1479,7 @@ def write_readme():
 </div>
 """
     (ROOT.parent / "README.md").write_text(readme, encoding="utf-8")
-    print("  ✓ README.md")
+    print("  OK README.md")
 
 # ══════════════════════════════════════════════════════════════════════════════
 # GITHUB ACTION
@@ -1395,18 +1527,18 @@ jobs:
     action_path = ROOT.parent / ".github" / "workflows" / "profile-cards.yml"
     action_path.parent.mkdir(parents=True, exist_ok=True)
     action_path.write_text(action, encoding="utf-8")
-    print("  ✓ .github/workflows/profile-cards.yml")
+    print("  OK .github/workflows/profile-cards.yml")
 
 # ══════════════════════════════════════════════════════════════════════════════
 # MAIN
 # ══════════════════════════════════════════════════════════════════════════════
 def main():
-    print("🎨 Rendering GitHub Profile Cards for @Veenbreeze …\n")
-    print("📡 Fetching GitHub data …")
+    print("Rendering GitHub Profile Cards for @Veenbreeze...\n")
+    print("Fetching GitHub data...")
     data = fetch_data()
     print(f"   followers={data['followers']}, repos={data['repos']}, stars={data['stars']}\n")
 
-    print("🖼  Rendering cards …")
+    print("Rendering cards...")
     card_header(data)
     card_about()
     card_tech_stack()
@@ -1416,16 +1548,16 @@ def main():
     card_tetris(data)
     card_activity(data)
     card_trophies(data)
-    card_achievements()
+    card_achievements(data)
     card_competitive()
     card_projects()
     card_links()
 
-    print("\n📝 Writing README.md …")
+    print("\nWriting README.md...")
     write_readme()
     write_action()
 
-    print("\n✅ All done! Files ready to push:")
+    print("\nAll done! Files ready to push:")
     print("   profile/render.py")
     print("   profile/cards/   (13 SVG cards)")
     print("   README.md")
