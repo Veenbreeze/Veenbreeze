@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="630" height="320" viewBox="0 0 630 320" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+    <linearGradient id="coin_grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD45C"/>
+      <stop offset="100%" stop-color="#C8900A"/>
+    </linearGradient>
+  </defs>
+  <rect width="630" height="320" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+  <text x="315" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">GitHub Stats</text>
+        <text x="30" y="72" font-family="monospace" font-size="13" fill="#A29C94">Commits</text>
+        <rect x="95" y="58" width="0" height="20" rx="4" fill="#FF8A3D">
+
+          <animate attributeName="width" values="0;350" dur="1.5s"
+            begin="0.0s" fill="freeze"/>
+        </rect>
+        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">480</text>
+
+        <text x="30" y="118" font-family="monospace" font-size="13" fill="#A29C94">PRs</text>
+        <rect x="95" y="104" width="0" height="20" rx="4" fill="#FFD45C">
+
+          <animate attributeName="width" values="0;13" dur="1.5s"
+            begin="0.2s" fill="freeze"/>
+        </rect>
+        <text x="116" y="118" font-family="monospace" font-size="13" fill="#F3EEE6">18</text>
+
+        <text x="30" y="164" font-family="monospace" font-size="13" fill="#A29C94">Issues</text>
+        <rect x="95" y="150" width="0" height="20" rx="4" fill="#8FD694">
+
+          <animate attributeName="width" values="0;8" dur="1.5s"
+            begin="0.4s" fill="freeze"/>
+        </rect>
+        <text x="111" y="164" font-family="monospace" font-size="13" fill="#F3EEE6">12</text>
+
+        <text x="30" y="210" font-family="monospace" font-size="13" fill="#A29C94">Stars</text>
+        <rect x="95" y="196" width="0" height="20" rx="4" fill="#FF9EB1">
+
+          <animate attributeName="width" values="0;5" dur="1.5s"
+            begin="0.6000000000000001s" fill="freeze"/>
+        </rect>
+        <text x="108" y="210" font-family="monospace" font-size="13" fill="#F3EEE6">7</text>
+
+        <text x="30" y="256" font-family="monospace" font-size="13" fill="#A29C94">Repos</text>
+        <rect x="95" y="242" width="0" height="20" rx="4" fill="#FF8A3D">
+
+          <animate attributeName="width" values="0;31" dur="1.5s"
+            begin="0.8s" fill="freeze"/>
+        </rect>
+        <text x="134" y="256" font-family="monospace" font-size="13" fill="#F3EEE6">43</text>
+
+        <text x="30" y="302" font-family="monospace" font-size="13" fill="#A29C94">Contrib</text>
+        <rect x="95" y="288" width="0" height="20" rx="4" fill="#FFD45C">
+
+          <animate attributeName="width" values="0;5" dur="1.5s"
+            begin="1.0s" fill="freeze"/>
+        </rect>
+        <text x="108" y="302" font-family="monospace" font-size="13" fill="#F3EEE6">8</text>
+    <g transform="translate(530,160)">
+      <circle r="55" fill="url(#coin_grad)" stroke="#FFD45C" stroke-width="3"/>
+      <circle r="45" fill="none" stroke="#FFD45C" stroke-width="1" opacity="0.4"/>
+      <text x="0" y="10" font-family="monospace" font-size="30" font-weight="bold"
+        fill="#0F1012" text-anchor="middle">A+</text>
+      <text x="0" y="30" font-family="monospace" font-size="11"
+        fill="#0F1012" text-anchor="middle" opacity="0.7">RANK</text>
+
+      <animateTransform attributeName="transform" type="scale"
+        values="1 1;0.1 1;1 1" dur="6s" repeatCount="indefinite"
+        additive="sum"/>
+    </g>
+</svg>

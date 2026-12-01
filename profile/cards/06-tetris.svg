@@ -1,0 +1,3013 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1280" height="300" viewBox="0 0 1280 300" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+  </defs>
+  <rect width="1280" height="300" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+  <text x="640" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Contribution Tetris — 2024</text><text x="136" y="50" font-family="monospace" font-size="11" fill="#A29C94">Dec</text>
+<text x="231" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jan</text>
+<text x="307" y="50" font-family="monospace" font-size="11" fill="#A29C94">Feb</text>
+<text x="383" y="50" font-family="monospace" font-size="11" fill="#A29C94">Mar</text>
+<text x="478" y="50" font-family="monospace" font-size="11" fill="#A29C94">Apr</text>
+<text x="554" y="50" font-family="monospace" font-size="11" fill="#A29C94">May</text>
+<text x="630" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jun</text>
+<text x="725" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jul</text>
+<text x="801" y="50" font-family="monospace" font-size="11" fill="#A29C94">Aug</text>
+<text x="877" y="50" font-family="monospace" font-size="11" fill="#A29C94">Sep</text>
+<text x="972" y="50" font-family="monospace" font-size="11" fill="#A29C94">Oct</text>
+<text x="1048" y="50" font-family="monospace" font-size="11" fill="#A29C94">Nov</text>
+<text x="1124" y="50" font-family="monospace" font-size="11" fill="#A29C94">Dec</text>
+<text x="104" y="76" font-family="monospace" font-size="10" fill="#A29C94">Mon</text>
+<text x="104" y="114" font-family="monospace" font-size="10" fill="#A29C94">Wed</text>
+<text x="104" y="152" font-family="monospace" font-size="10" fill="#A29C94">Fri</text>
+<text x="104" y="190" font-family="monospace" font-size="10" fill="#A29C94">Sun</text>
+
+            <rect x="136" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="136" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="155" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="174" y="174" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="60" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="193" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="212" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="231" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="250" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="269" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="288" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="307" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="326" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="345" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="364" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="0.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="60" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="383" y="174" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="402" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="421" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="440" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="459" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="478" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="497" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="60" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="516" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="535" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="554" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="573" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="592" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="1.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="611" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="630" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="649" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="668" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.24s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="687" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.32s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="706" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.40s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="725" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.48s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="744" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.56s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="763" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.64s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="782" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.72s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="801" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.80s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="820" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.88s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="839" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="2.96s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="858" y="174" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.04s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="877" y="174" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.12s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="896" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.20s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="60" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="155" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="915" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.28s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="934" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.36s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="60" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="117" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="953" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.44s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="79" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="972" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.52s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="991" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.60s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1010" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.68s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1029" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.76s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1048" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.84s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1067" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="3.92s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="136" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1086" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="4.00s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="60" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="98" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="155" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1105" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="4.08s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="60" width="16" height="16" rx="2" fill="#2E4429">
+              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-76;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="79" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-95;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="98" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="117" width="16" height="16" rx="2" fill="#8FD694">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="136" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-171;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+
+            <rect x="1124" y="174" width="16" height="16" rx="2" fill="#2E4429">
+
+
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-190;0,0" dur="0.4s"
+                begin="4.16s" fill="freeze"/>
+            </rect>
+        <rect x="169" y="144" width="130" height="22" rx="4" fill="#FFD45C" opacity="0.95"/>
+        <text x="234" y="159" font-family="monospace" font-size="11" fill="#0F1012" text-anchor="middle">9 contributions · 2025-12-22</text>
+        <line x1="182" y1="166" x2="182" y2="174" stroke="#FFD45C" stroke-width="1.5"/>
+    <g transform="translate(126,0)">
+
+      <animateTransform attributeName="transform" type="translate"
+        values="0,0;1007,0;0,0" dur="16s" repeatCount="indefinite"/>
+      <rect x="0" y="30" width="24" height="8" rx="2" fill="#FFD45C"/>
+      <line x1="12" y1="38" x2="12" y2="55" stroke="#A29C94" stroke-width="2"/>
+      <rect x="-2" y="46" width="28" height="10" rx="3" fill="#FF8A3D"/>
+    </g><text x="1040" y="278" font-family="monospace" font-size="11" fill="#A29C94">Less</text>
+<rect x="1080" y="268" width="16" height="16" rx="2" fill="#1C1E22"/>
+<rect x="1102" y="268" width="16" height="16" rx="2" fill="#2E4429"/>
+<rect x="1124" y="268" width="16" height="16" rx="2" fill="#4C7A38"/>
+<rect x="1146" y="268" width="16" height="16" rx="2" fill="#8FD694"/>
+<rect x="1168" y="268" width="16" height="16" rx="2" fill="#FFD45C"/>
+<rect x="1190" y="268" width="16" height="16" rx="2" fill="#FF8A3D"/>
+<text x="1216" y="278" font-family="monospace" font-size="11" fill="#A29C94">More</text>
+</svg>

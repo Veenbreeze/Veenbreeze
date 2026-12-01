@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1280" height="220" viewBox="0 0 1280 220" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+  </defs>
+  <rect width="1280" height="220" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+  <text x="640" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">GitHub Achievements</text>
+        <g>
+          <polygon points="299.3,65.0 299.3,115.0 256.0,140.0 212.7,115.0 212.7,65.0 256.0,40.0" fill="#0F1012" stroke="#8FD694" stroke-width="3"/>
+          <polygon points="299.3,65.0 299.3,115.0 256.0,140.0 212.7,115.0 212.7,65.0 256.0,40.0" fill="#8FD694" opacity="0.1"/>
+          <text x="256" y="98" font-size="28" text-anchor="middle">🤝</text>
+
+          <text x="256" y="160" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Pair Extraordinaire</text>
+
+          <animateTransform attributeName="transform" type="rotate"
+            values="0 256 90;360 256 90" dur="8s" begin="0s" repeatCount="indefinite"
+            calcMode="spline" keySplines="0.4 0 0.2 1"/>
+        </g>
+
+        <g>
+          <polygon points="555.3,65.0 555.3,115.0 512.0,140.0 468.7,115.0 468.7,65.0 512.0,40.0" fill="#0F1012" stroke="#FFD45C" stroke-width="3"/>
+          <polygon points="555.3,65.0 555.3,115.0 512.0,140.0 468.7,115.0 468.7,65.0 512.0,40.0" fill="#FFD45C" opacity="0.1"/>
+          <text x="512" y="98" font-size="28" text-anchor="middle">⚡</text>
+
+          <text x="512" y="160" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Quickdraw</text>
+
+          <animateTransform attributeName="transform" type="rotate"
+            values="0 512 90;360 512 90" dur="8s" begin="2s" repeatCount="indefinite"
+            calcMode="spline" keySplines="0.4 0 0.2 1"/>
+        </g>
+
+        <g>
+          <polygon points="811.3,65.0 811.3,115.0 768.0,140.0 724.7,115.0 724.7,65.0 768.0,40.0" fill="#0F1012" stroke="#FF9EB1" stroke-width="3"/>
+          <polygon points="811.3,65.0 811.3,115.0 768.0,140.0 724.7,115.0 724.7,65.0 768.0,40.0" fill="#FF9EB1" opacity="0.1"/>
+          <text x="768" y="98" font-size="28" text-anchor="middle">🎲</text>
+
+          <text x="768" y="160" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">YOLO</text>
+
+          <animateTransform attributeName="transform" type="rotate"
+            values="0 768 90;360 768 90" dur="8s" begin="4s" repeatCount="indefinite"
+            calcMode="spline" keySplines="0.4 0 0.2 1"/>
+        </g>
+
+        <g>
+          <polygon points="1067.3,65.0 1067.3,115.0 1024.0,140.0 980.7,115.0 980.7,65.0 1024.0,40.0" fill="#0F1012" stroke="#FF8A3D" stroke-width="3"/>
+          <polygon points="1067.3,65.0 1067.3,115.0 1024.0,140.0 980.7,115.0 980.7,65.0 1024.0,40.0" fill="#FF8A3D" opacity="0.1"/>
+          <text x="1024" y="98" font-size="28" text-anchor="middle">🦈</text>
+
+            <rect x="1054" y="45" width="30" height="18" rx="9" fill="#FF8A3D"/>
+            <text x="1069" y="58" font-family="monospace" font-size="12" font-weight="bold" fill="#0F1012" text-anchor="middle">x2</text>
+          <text x="1024" y="160" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Pull Shark</text>
+
+          <animateTransform attributeName="transform" type="rotate"
+            values="0 1024 90;360 1024 90" dur="8s" begin="6s" repeatCount="indefinite"
+            calcMode="spline" keySplines="0.4 0 0.2 1"/>
+        </g>
+</svg>

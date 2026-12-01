@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="630" height="320" viewBox="0 0 630 320" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+  </defs>
+  <rect width="630" height="320" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+  <text x="315" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Most Used Languages</text><path d="M 220.00 45.00 A 120 120 0 0 1 257.08 279.13 L 241.01 229.67 A 68 68 0 0 0 220.00 97.00 Z" fill="#FF8A3D" opacity="0">
+          <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.0s" fill="freeze"/></path>
+<path d="M 257.08 279.13 A 120 120 0 0 1 100.95 180.04 L 152.54 173.52 A 68 68 0 0 0 241.01 229.67 Z" fill="#FFD45C" opacity="0">
+          <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.3s" fill="freeze"/></path>
+<path d="M 100.95 180.04 A 120 120 0 0 1 137.85 77.52 L 173.45 115.43 A 68 68 0 0 0 152.54 173.52 Z" fill="#8FD694" opacity="0">
+          <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.6s" fill="freeze"/></path>
+<path d="M 137.85 77.52 A 120 120 0 0 1 190.16 48.77 L 203.09 99.14 A 68 68 0 0 0 173.45 115.43 Z" fill="#FF9EB1" opacity="0">
+          <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.8999999999999999s" fill="freeze"/></path>
+<path d="M 190.16 48.77 A 120 120 0 0 1 220.00 45.00 L 220.00 97.00 A 68 68 0 0 0 203.09 99.14 Z" fill="#A29C94" opacity="0">
+          <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.2s" fill="freeze"/></path>
+    <text x="220" y="157" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="middle">top lang</text>
+    <text x="220" y="179" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">TypeScript</text>
+        <rect x="390" y="66" width="14" height="14" rx="3" fill="#FF8A3D"/>
+        <text x="412" y="80" font-family="monospace" font-size="14" fill="#F3EEE6">TypeScript</text>
+        <text x="590" y="80" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">45%</text>
+
+        <rect x="390" y="104" width="14" height="14" rx="3" fill="#FFD45C"/>
+        <text x="412" y="118" font-family="monospace" font-size="14" fill="#F3EEE6">Python</text>
+        <text x="590" y="118" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">28%</text>
+
+        <rect x="390" y="142" width="14" height="14" rx="3" fill="#8FD694"/>
+        <text x="412" y="156" font-family="monospace" font-size="14" fill="#F3EEE6">PHP</text>
+        <text x="590" y="156" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">15%</text>
+
+        <rect x="390" y="180" width="14" height="14" rx="3" fill="#FF9EB1"/>
+        <text x="412" y="194" font-family="monospace" font-size="14" fill="#F3EEE6">JavaScript</text>
+        <text x="590" y="194" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">8%</text>
+
+        <rect x="390" y="218" width="14" height="14" rx="3" fill="#A29C94"/>
+        <text x="412" y="232" font-family="monospace" font-size="14" fill="#F3EEE6">Other</text>
+        <text x="590" y="232" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">4%</text>
+</svg>

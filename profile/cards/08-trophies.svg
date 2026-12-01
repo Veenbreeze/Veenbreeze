@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1280" height="290" viewBox="0 0 1280 290" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+  </defs>
+  <rect width="1280" height="290" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+  <text x="640" y="40" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">🏆 Trophy Cabinet</text>
+        <!-- Trophy 1: Commits -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="80" cy="130" rx="38" ry="12" fill="#C0C0C0" opacity="0.3"/>
+          <rect x="50" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_0)"/>
+          <ellipse cx="80" cy="90" rx="30" ry="8" fill="#C0C0C0" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M50,100 Q30,110 50,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M110,100 Q130,110 110,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="74" y="135" width="12" height="25" fill="#C0C0C0" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="52" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="80" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">480</text>
+          <!-- Label -->
+          <text x="80" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Commits</text>
+          <!-- Progress bar -->
+          <rect x="25" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="25" y="205" width="105" height="6" rx="3" fill="#C0C0C0"/>
+          <!-- Spotlight -->
+          <ellipse cx="80" cy="250" rx="40" ry="8" fill="#C0C0C0" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_0" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#C0C0C0" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#C0C0C0" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#C0C0C0" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="0.0s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 2: Stars -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="254" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <rect x="224" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_1)"/>
+          <ellipse cx="254" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M224,100 Q204,110 224,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M284,100 Q304,110 284,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="248" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="226" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="254" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">7</text>
+          <!-- Label -->
+          <text x="254" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Stars</text>
+          <!-- Progress bar -->
+          <rect x="199" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="199" y="205" width="15" height="6" rx="3" fill="#CD7F32"/>
+          <!-- Spotlight -->
+          <ellipse cx="254" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_1" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="0.4s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 3: PRs -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="428" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <rect x="398" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_2)"/>
+          <ellipse cx="428" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M398,100 Q378,110 398,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M458,100 Q478,110 458,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="422" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="400" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="428" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">18</text>
+          <!-- Label -->
+          <text x="428" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">PRs</text>
+          <!-- Progress bar -->
+          <rect x="373" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="373" y="205" width="19" height="6" rx="3" fill="#CD7F32"/>
+          <!-- Spotlight -->
+          <ellipse cx="428" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_2" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="0.8s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 4: Repos -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="602" cy="130" rx="38" ry="12" fill="#C0C0C0" opacity="0.3"/>
+          <rect x="572" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_3)"/>
+          <ellipse cx="602" cy="90" rx="30" ry="8" fill="#C0C0C0" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M572,100 Q552,110 572,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M632,100 Q652,110 632,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="596" y="135" width="12" height="25" fill="#C0C0C0" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="574" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="602" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">43</text>
+          <!-- Label -->
+          <text x="602" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Repos</text>
+          <!-- Progress bar -->
+          <rect x="547" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="547" y="205" width="94" height="6" rx="3" fill="#C0C0C0"/>
+          <!-- Spotlight -->
+          <ellipse cx="602" cy="250" rx="40" ry="8" fill="#C0C0C0" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_3" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#C0C0C0" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#C0C0C0" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#C0C0C0" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="1.2000000000000002s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 5: Followers -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="776" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <rect x="746" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_4)"/>
+          <ellipse cx="776" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M746,100 Q726,110 746,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M806,100 Q826,110 806,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="770" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="748" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="776" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">24</text>
+          <!-- Label -->
+          <text x="776" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Followers</text>
+          <!-- Progress bar -->
+          <rect x="721" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="721" y="205" width="26" height="6" rx="3" fill="#CD7F32"/>
+          <!-- Spotlight -->
+          <ellipse cx="776" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_4" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="1.6s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 6: Issues -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="950" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <rect x="920" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_5)"/>
+          <ellipse cx="950" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M920,100 Q900,110 920,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M980,100 Q1000,110 980,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="944" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="922" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="950" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">12</text>
+          <!-- Label -->
+          <text x="950" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Issues</text>
+          <!-- Progress bar -->
+          <rect x="895" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="895" y="205" width="13" height="6" rx="3" fill="#CD7F32"/>
+          <!-- Spotlight -->
+          <ellipse cx="950" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_5" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="2.0s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+
+        <!-- Trophy 7: Years -->
+        <g transform="translate(0,0)">
+          <!-- Cup body -->
+          <ellipse cx="1124" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <rect x="1094" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_6)"/>
+          <ellipse cx="1124" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <!-- Handles -->
+          <path d="M1094,100 Q1074,110 1094,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M1154,100 Q1174,110 1154,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <!-- Stem -->
+          <rect x="1118" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <!-- Base -->
+          <rect x="1096" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <!-- Rank text -->
+          <text x="1124" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">2</text>
+          <!-- Label -->
+          <text x="1124" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Years</text>
+          <!-- Progress bar -->
+          <rect x="1069" y="205" width="110" height="6" rx="3" fill="#26292E"/>
+          <rect x="1069" y="205" width="44" height="6" rx="3" fill="#CD7F32"/>
+          <!-- Spotlight -->
+          <ellipse cx="1124" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <defs>
+            <linearGradient id="trophy_grad_6" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="2.4000000000000004s" repeatCount="indefinite"/>
+            </linearGradient>
+          </defs>
+        </g>
+</svg>

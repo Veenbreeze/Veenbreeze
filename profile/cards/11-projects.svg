@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1280" height="220" viewBox="0 0 1280 220" role="img">
+  <defs>
+    <style>
+      @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+    </style>
+
+  </defs>
+  <rect width="1280" height="220" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
+
+        <a href="https://github.com/Veenbreeze/abode-harmony-83" target="_blank">
+          <rect x="4" y="4" width="312" height="212" rx="14" fill="#0F1012" stroke="#FF8A3D" stroke-width="2"/>
+          <!-- Language pill -->
+          <rect x="16" y="22" width="90" height="20" rx="10" fill="#FF8A3D" opacity="0.2"/>
+          <text x="61" y="36" font-family="monospace" font-size="11" fill="#FF8A3D" text-anchor="middle">TypeScript</text>
+          <!-- Public chip -->
+          <rect x="118" y="22" width="52" height="20" rx="10" fill="#26292E"/>
+          <text x="144" y="36" font-family="monospace" font-size="11" fill="#A29C94" text-anchor="middle">Public</text>
+          <!-- Name -->
+          <text x="16" y="75" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6">abode-harmony-83</text>
+          <!-- Description (2 lines) -->
+          <text x="16" y="98" font-family="monospace" font-size="12" fill="#A29C94">React &amp; TypeScript property manageme</text>
+          <text x="16" y="114" font-family="monospace" font-size="12" fill="#A29C94">nt system for landlords &amp; tenants</text>
+          <!-- Tech logos/pills -->
+          <text x="16" y="155" font-family="monospace" font-size="12" fill="#FF8A3D">React · TypeScript · Tailwind</text>
+          <!-- Hover line -->
+          <line x1="16" y1="200" x2="304" y2="200" stroke="#FF8A3D" stroke-width="2" opacity="0.4"/>
+        </a>
+
+        <a href="https://github.com/Veenbreeze/wi-fi-in-tanzania" target="_blank">
+          <rect x="324" y="4" width="312" height="212" rx="14" fill="#0F1012" stroke="#FFD45C" stroke-width="2"/>
+          <!-- Language pill -->
+          <rect x="336" y="22" width="90" height="20" rx="10" fill="#FFD45C" opacity="0.2"/>
+          <text x="381" y="36" font-family="monospace" font-size="11" fill="#FFD45C" text-anchor="middle">TypeScript</text>
+          <!-- Public chip -->
+          <rect x="438" y="22" width="52" height="20" rx="10" fill="#26292E"/>
+          <text x="464" y="36" font-family="monospace" font-size="11" fill="#A29C94" text-anchor="middle">Public</text>
+          <!-- Name -->
+          <text x="336" y="75" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6">wi-fi-in-tanzania</text>
+          <!-- Description (2 lines) -->
+          <text x="336" y="98" font-family="monospace" font-size="12" fill="#A29C94">Platform to find Wi-Fi hotspots &amp; re</text>
+          <text x="336" y="114" font-family="monospace" font-size="12" fill="#A29C94">laxation spots across Tanzania</text>
+          <!-- Tech logos/pills -->
+          <text x="336" y="155" font-family="monospace" font-size="12" fill="#FFD45C">TypeScript · React · Maps API</text>
+          <!-- Hover line -->
+          <line x1="336" y1="200" x2="624" y2="200" stroke="#FFD45C" stroke-width="2" opacity="0.4"/>
+        </a>
+
+        <a href="https://github.com/Veenbreeze/certifywell" target="_blank">
+          <rect x="644" y="4" width="312" height="212" rx="14" fill="#0F1012" stroke="#8FD694" stroke-width="2"/>
+          <!-- Language pill -->
+          <rect x="656" y="22" width="90" height="20" rx="10" fill="#8FD694" opacity="0.2"/>
+          <text x="701" y="36" font-family="monospace" font-size="11" fill="#8FD694" text-anchor="middle">JavaScript</text>
+          <!-- Public chip -->
+          <rect x="758" y="22" width="52" height="20" rx="10" fill="#26292E"/>
+          <text x="784" y="36" font-family="monospace" font-size="11" fill="#A29C94" text-anchor="middle">Public</text>
+          <!-- Name -->
+          <text x="656" y="75" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6">certifywell</text>
+          <!-- Description (2 lines) -->
+          <text x="656" y="98" font-family="monospace" font-size="12" fill="#A29C94">Online Examination Portal — manage e</text>
+          <text x="656" y="114" font-family="monospace" font-size="12" fill="#A29C94">xams, students &amp; results (PHP/MySQL)</text>
+          <!-- Tech logos/pills -->
+          <text x="656" y="155" font-family="monospace" font-size="12" fill="#8FD694">PHP · MySQL · JavaScript</text>
+          <!-- Hover line -->
+          <line x1="656" y1="200" x2="944" y2="200" stroke="#8FD694" stroke-width="2" opacity="0.4"/>
+        </a>
+
+        <a href="https://github.com/Veenbreeze/hospital-system" target="_blank">
+          <rect x="964" y="4" width="312" height="212" rx="14" fill="#0F1012" stroke="#FF9EB1" stroke-width="2"/>
+          <!-- Language pill -->
+          <rect x="976" y="22" width="90" height="20" rx="10" fill="#FF9EB1" opacity="0.2"/>
+          <text x="1021" y="36" font-family="monospace" font-size="11" fill="#FF9EB1" text-anchor="middle">Python</text>
+          <!-- Public chip -->
+          <rect x="1078" y="22" width="52" height="20" rx="10" fill="#26292E"/>
+          <text x="1104" y="36" font-family="monospace" font-size="11" fill="#A29C94" text-anchor="middle">Public</text>
+          <!-- Name -->
+          <text x="976" y="75" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6">hospital-system</text>
+          <!-- Description (2 lines) -->
+          <text x="976" y="98" font-family="monospace" font-size="12" fill="#A29C94">Meditrack — healthcare platform for </text>
+          <text x="976" y="114" font-family="monospace" font-size="12" fill="#A29C94">patient care &amp; medication tracking</text>
+          <!-- Tech logos/pills -->
+          <text x="976" y="155" font-family="monospace" font-size="12" fill="#FF9EB1">Python · Django · PostgreSQL</text>
+          <!-- Hover line -->
+          <line x1="976" y1="200" x2="1264" y2="200" stroke="#FF9EB1" stroke-width="2" opacity="0.4"/>
+        </a>
+</svg>
