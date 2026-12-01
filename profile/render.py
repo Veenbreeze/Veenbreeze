@@ -69,6 +69,7 @@ ROOT   = Path(__file__).parent
 CARDS  = ROOT / "cards"
 ICONS  = ROOT / "icons.json"
 FONT_DIR = ROOT / "assets" / "fonts"
+AVATAR = ROOT / "assets" / "avatar.jpeg"
 CARDS.mkdir(exist_ok=True)
 
 # ── GitHub API ─────────────────────────────────────────────────────────────
@@ -295,6 +296,7 @@ FONT_CSS = "\n".join((
     "text{font-family:'Fragment Mono',monospace}"
     ".display{font-family:'Bricolage Grotesque','Arial Black',sans-serif}"
 ))
+AVATAR_HREF = f"data:image/jpeg;base64,{base64.b64encode(AVATAR.read_bytes()).decode('ascii')}"
 
 # ── Color heat scale ───────────────────────────────────────────────────────
 HEAT = ["#1C1E22","#2E4429","#4C7A38","#8FD694","#FFD45C","#FF8A3D"]
@@ -395,11 +397,6 @@ def card_header(data: dict):
             f'stroke="{heat_color(cnt)}" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>'
         )
 
-    # Avatar image
-    avatar_url = f"https://avatars.githubusercontent.com/u/171261230?v=4"
-    # We'll use the GitHub CDN avatar directly (works in GitHub markdown)
-    avatar_href = f"https://avatars.githubusercontent.com/u/171261230?s=200&v=4"
-
     # Gradient ring
     ring_anim = "" if STATIC else f"""
       <animateTransform attributeName="gradientTransform" type="rotate"
@@ -473,8 +470,8 @@ def card_header(data: dict):
     {"".join(halo_bars)}
 
     <!-- Avatar image -->
-    <image href="{esc(avatar_href)}" x="{ax-96}" y="{ay-96}"
-      width="192" height="192" clip-path="url(#avatar_clip)"/>
+    <image href="{AVATAR_HREF}" x="{ax-96}" y="{ay-96}"
+      width="192" height="192" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar_clip)"/>
     {sweep}
     {f'    <text x="{rx}" y="328" font-family="monospace" font-size="12" fill="{BUTTER}">SAMPLE DATA · set GITHUB_TOKEN for live metrics</text>' if sample_data else ''}
 
@@ -557,8 +554,8 @@ def card_about():
 
     # Mini avatar + header
     header = f"""
-    <image href="https://avatars.githubusercontent.com/u/171261230?s=40&amp;v=4"
-      x="30" y="20" width="40" height="40" clip-path="url(#mini_clip)"/>
+    <image href="{AVATAR_HREF}" x="30" y="20" width="40" height="40"
+      preserveAspectRatio="xMidYMid slice" clip-path="url(#mini_clip)"/>
     <clipPath id="mini_clip"><circle cx="50" cy="40" r="20"/></clipPath>
     <circle cx="62" cy="52" r="6" fill="{SAGE}"/>
     <text x="82" y="37" font-family="monospace" font-size="14" font-weight="bold" fill="{TEXT}">{esc(FULL_NAME)}</text>
