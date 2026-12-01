@@ -4,10 +4,10 @@
     <style>
       @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
     </style>
-
+    
   </defs>
   <rect width="1280" height="220" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
-
+  
         <a href="https://github.com/Veenbreeze/abode-harmony-83" target="_blank">
           <rect x="4" y="4" width="312" height="212" rx="14" fill="#0F1012" stroke="#FF8A3D" stroke-width="2"/>
           <!-- Language pill -->

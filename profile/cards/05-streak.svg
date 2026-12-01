@@ -4,27 +4,27 @@
     <style>
       @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
     </style>
-
+    
   </defs>
   <rect width="1280" height="220" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
-
+  
     <line x1="427" y1="50" x2="427" y2="200" stroke="#26292E" stroke-width="1" opacity="0.5"/>
     <line x1="853" y1="50" x2="853" y2="200" stroke="#26292E" stroke-width="1" opacity="0.5"/>
     <text x="640" y="35" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Contribution Streak</text>
-
+        
         <text x="213" y="110" font-family="monospace" font-size="32"
-          font-weight="bold" fill="#8FD694" text-anchor="middle">320</text>
+          font-weight="bold" fill="#8FD694" text-anchor="middle">514</text>
         <text x="213" y="175" font-family="monospace" font-size="14" fill="#F3EEE6" text-anchor="middle">Total Contributions</text>
         <text x="213" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">This year</text>
 
-
+        
             <circle cx="640" cy="130" r="50" fill="none" stroke="#26292E" stroke-width="6"/>
             <circle cx="640" cy="130" r="50" fill="none" stroke="#FF8A3D" stroke-width="6"
-              stroke-dasharray="83.8 314.2" stroke-dashoffset="78.5"
+              stroke-dasharray="52.4 314.2" stroke-dashoffset="78.5"
               stroke-linecap="round"/>
             <g transform="translate(625,55)">
               <path d="M20 35 Q15 20 20 10 Q22 5 25 10 Q30 20 25 35 Z" fill="#FF8A3D" opacity="0.9">
-
+                
       <animate attributeName="d"
         values="M20 35 Q15 20 20 10 Q22 5 25 10 Q30 20 25 35 Z;
                 M20 35 Q12 18 22 8 Q25 3 28 9 Q33 20 25 35 Z;
@@ -33,13 +33,13 @@
               </path>
             </g>
         <text x="640" y="140" font-family="monospace" font-size="24"
-          font-weight="bold" fill="#FF8A3D" text-anchor="middle">8 days</text>
+          font-weight="bold" fill="#FF8A3D" text-anchor="middle">5 days</text>
         <text x="640" y="175" font-family="monospace" font-size="14" fill="#F3EEE6" text-anchor="middle">Current Streak</text>
-        <text x="640" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">Since 2025-12-04</text>
+        <text x="640" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">Since 2025-12-01</text>
 
-
+        
         <text x="1067" y="110" font-family="monospace" font-size="32"
-          font-weight="bold" fill="#FFD45C" text-anchor="middle">8 days</text>
+          font-weight="bold" fill="#FFD45C" text-anchor="middle">5 days</text>
         <text x="1067" y="175" font-family="monospace" font-size="14" fill="#F3EEE6" text-anchor="middle">Longest Streak</text>
-        <text x="1067" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">2026-02-11 → 2026-02-18</text>
+        <text x="1067" y="195" font-family="monospace" font-size="12" fill="#A29C94" text-anchor="middle">2026-01-05 → 2026-01-09</text>
 </svg>

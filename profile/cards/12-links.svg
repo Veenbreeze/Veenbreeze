@@ -4,10 +4,10 @@
     <style>
       @media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
     </style>
-
+    
   </defs>
   <rect width="1280" height="180" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
-
+  
         <a href="https://github.com/Veenbreeze" target="_blank">
           <rect x="10" y="20" width="171" height="90" rx="12" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
           <g transform="translate(83,40)">
@@ -16,7 +16,7 @@
           <text x="95" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">GitHub</text>
           <!-- Glow underline -->
           <rect x="20" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="0.0s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -29,7 +29,7 @@
           <text x="276" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Portfolio</text>
           <!-- Glow underline -->
           <rect x="201" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="0.4s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -42,7 +42,7 @@
           <text x="457" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">LinkedIn</text>
           <!-- Glow underline -->
           <rect x="382" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="0.8s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -55,7 +55,7 @@
           <text x="638" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">LeetCode</text>
           <!-- Glow underline -->
           <rect x="563" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="1.2000000000000002s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -68,7 +68,7 @@
           <text x="819" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Email</text>
           <!-- Glow underline -->
           <rect x="744" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="1.6s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -81,7 +81,7 @@
           <text x="1000" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">Instagram</text>
           <!-- Glow underline -->
           <rect x="925" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="2.0s" repeatCount="indefinite"/>
           </rect>
         </a>
@@ -94,13 +94,13 @@
           <text x="1181" y="128" font-family="monospace" font-size="13" fill="#F3EEE6" text-anchor="middle">TikTok</text>
           <!-- Glow underline -->
           <rect x="1106" y="110" width="151" height="2" rx="1" fill="#FF8A3D" opacity="0">
-
+            
           <animate attributeName="opacity" values="0;0.5;0" dur="3s" begin="2.4000000000000004s" repeatCount="indefinite"/>
           </rect>
         </a>
     <text x="640" y="162" font-family="monospace" font-size="14" fill="#A29C94" text-anchor="middle" opacity="0">
       Thanks for stopping by — let's build something that scales.
-
+      
       <animate attributeName="opacity" values="0;1" dur="2s" fill="freeze"/>
     </text>
 </svg>
