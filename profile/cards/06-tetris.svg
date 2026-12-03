@@ -87,7 +87,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="136" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="136" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -879,7 +879,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="383" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="383" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -897,7 +897,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="383" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="383" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1302,7 +1302,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="516" y="79" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1365,7 +1365,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="535" y="79" width="16" height="16" rx="2" fill="#FF8A3D">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1563,7 +1563,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="592" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2814,7 +2814,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="972" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="972" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3328,10 +3328,28 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
             </rect>
 
             <rect x="1124" y="98" width="16" height="16" rx="2" fill="#4C7A38">
-              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+              
               
               <animateTransform attributeName="transform" type="translate"
                 values="0,-114;0,0;0,4;0,0;0,0;0,300;0,-114"
+                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
+                dur="16s" begin="4.16s" repeatCount="indefinite"/>
+            </rect>
+
+            <rect x="1124" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+              
+              
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-133;0,0;0,4;0,0;0,0;0,300;0,-133"
+                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
+                dur="16s" begin="4.16s" repeatCount="indefinite"/>
+            </rect>
+
+            <rect x="1124" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+              
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-152;0,0;0,4;0,0;0,0;0,300;0,-152"
                 keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
                 dur="16s" begin="4.16s" repeatCount="indefinite"/>
             </rect>
