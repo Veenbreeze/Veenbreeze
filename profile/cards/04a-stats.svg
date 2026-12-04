@@ -21,7 +21,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <animate attributeName="width" values="0;350" dur="1.5s"
             begin="0.0s" fill="freeze"/>
         </rect>
-        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">372</text>
+        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">374</text>
 
         <text x="30" y="118" font-family="monospace" font-size="13" fill="#A29C94">PRs</text>
         <rect x="95" y="104" width="0" height="20" rx="4" fill="#FFD45C">

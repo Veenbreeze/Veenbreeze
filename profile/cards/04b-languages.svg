@@ -18,9 +18,9 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.6s" fill="freeze"/></path>
 <path d="M 171.99 55.02 A 120 120 0 0 1 190.91 48.58 L 203.52 99.03 A 68 68 0 0 0 192.79 102.68 Z" fill="#FF9EB1" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.8999999999999999s" fill="freeze"/></path>
-<path d="M 190.91 48.58 A 120 120 0 0 1 202.34 46.31 L 209.99 97.74 A 68 68 0 0 0 203.52 99.03 Z" fill="#A29C94" opacity="0">
+<path d="M 190.91 48.58 A 120 120 0 0 1 202.33 46.31 L 209.99 97.74 A 68 68 0 0 0 203.52 99.03 Z" fill="#A29C94" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.2s" fill="freeze"/></path>
-<path d="M 202.34 46.31 A 120 120 0 0 1 205.61 45.87 L 211.85 97.49 A 68 68 0 0 0 209.99 97.74 Z" fill="#6B8FA3" opacity="0">
+<path d="M 202.33 46.31 A 120 120 0 0 1 205.61 45.87 L 211.85 97.49 A 68 68 0 0 0 209.99 97.74 Z" fill="#6B8FA3" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.5s" fill="freeze"/></path>
     <text x="220" y="157" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="middle">top lang</text>
     <text x="220" y="179" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Python</text>
