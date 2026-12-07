@@ -164,7 +164,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
         <text x="535" y="272" font-family="monospace" font-size="13" fill="#A29C94">stars</text>
         <text x="720" y="252" font-family="monospace" font-size="26" font-weight="bold" fill="#F3EEE6">44</text>
         <text x="720" y="272" font-family="monospace" font-size="13" fill="#A29C94">repos</text>
-        <text x="905" y="252" font-family="monospace" font-size="26" font-weight="bold" fill="#F3EEE6">518</text>
+        <text x="905" y="252" font-family="monospace" font-size="26" font-weight="bold" fill="#F3EEE6">509</text>
         <text x="905" y="272" font-family="monospace" font-size="13" fill="#A29C94">this year</text>
 
     <!-- Profile views badge -->
