@@ -16,18 +16,18 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
   </defs>
   <rect width="1280" height="300" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
   <text x="640" y="20" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Contribution Tetris — 2026</text><text x="136" y="50" font-family="monospace" font-size="11" fill="#A29C94">Dec</text>
-<text x="193" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jan</text>
-<text x="269" y="50" font-family="monospace" font-size="11" fill="#A29C94">Feb</text>
-<text x="345" y="50" font-family="monospace" font-size="11" fill="#A29C94">Mar</text>
-<text x="440" y="50" font-family="monospace" font-size="11" fill="#A29C94">Apr</text>
-<text x="516" y="50" font-family="monospace" font-size="11" fill="#A29C94">May</text>
-<text x="611" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jun</text>
-<text x="687" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jul</text>
-<text x="763" y="50" font-family="monospace" font-size="11" fill="#A29C94">Aug</text>
-<text x="858" y="50" font-family="monospace" font-size="11" fill="#A29C94">Sep</text>
-<text x="934" y="50" font-family="monospace" font-size="11" fill="#A29C94">Oct</text>
-<text x="1010" y="50" font-family="monospace" font-size="11" fill="#A29C94">Nov</text>
-<text x="1105" y="50" font-family="monospace" font-size="11" fill="#A29C94">Dec</text>
+<text x="174" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jan</text>
+<text x="250" y="50" font-family="monospace" font-size="11" fill="#A29C94">Feb</text>
+<text x="326" y="50" font-family="monospace" font-size="11" fill="#A29C94">Mar</text>
+<text x="421" y="50" font-family="monospace" font-size="11" fill="#A29C94">Apr</text>
+<text x="497" y="50" font-family="monospace" font-size="11" fill="#A29C94">May</text>
+<text x="592" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jun</text>
+<text x="668" y="50" font-family="monospace" font-size="11" fill="#A29C94">Jul</text>
+<text x="744" y="50" font-family="monospace" font-size="11" fill="#A29C94">Aug</text>
+<text x="839" y="50" font-family="monospace" font-size="11" fill="#A29C94">Sep</text>
+<text x="915" y="50" font-family="monospace" font-size="11" fill="#A29C94">Oct</text>
+<text x="991" y="50" font-family="monospace" font-size="11" fill="#A29C94">Nov</text>
+<text x="1086" y="50" font-family="monospace" font-size="11" fill="#A29C94">Dec</text>
 <text x="104" y="76" font-family="monospace" font-size="10" fill="#A29C94">Mon</text>
 <text x="104" y="114" font-family="monospace" font-size="10" fill="#A29C94">Wed</text>
 <text x="104" y="152" font-family="monospace" font-size="10" fill="#A29C94">Fri</text>
@@ -51,7 +51,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="136" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="136" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -60,7 +60,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="136" y="117" width="16" height="16" rx="2" fill="#FF8A3D">
+            <rect x="136" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -87,7 +87,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="136" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="136" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -105,7 +105,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="155" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="155" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -114,7 +114,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="155" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="155" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -168,7 +168,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="174" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="174" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -177,7 +177,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="174" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="174" y="98" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -186,7 +186,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="174" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="174" y="117" width="16" height="16" rx="2" fill="#FF8A3D">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -195,7 +195,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="174" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="174" y="136" width="16" height="16" rx="2" fill="#FFD45C">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -204,7 +204,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="174" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="174" y="155" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -231,7 +231,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="193" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="193" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -240,7 +240,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="193" y="98" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="193" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -249,7 +249,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="193" y="117" width="16" height="16" rx="2" fill="#FF8A3D">
+            <rect x="193" y="117" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -258,7 +258,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="193" y="136" width="16" height="16" rx="2" fill="#FFD45C">
+            <rect x="193" y="136" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -267,7 +267,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="193" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="193" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -285,7 +285,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="212" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="212" y="60" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -303,7 +303,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="212" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="212" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -312,7 +312,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="212" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="212" y="117" width="16" height="16" rx="2" fill="#FFD45C">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -321,7 +321,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="212" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="212" y="136" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -348,7 +348,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="231" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="231" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -357,7 +357,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="231" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="231" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -375,7 +375,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="231" y="117" width="16" height="16" rx="2" fill="#FFD45C">
+            <rect x="231" y="117" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -384,7 +384,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="231" y="136" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="231" y="136" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -393,7 +393,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="231" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="231" y="155" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -429,7 +429,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="250" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="250" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -438,7 +438,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="250" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="250" y="117" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -456,7 +456,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="250" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="250" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -465,7 +465,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="250" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="250" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -483,7 +483,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="269" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -492,7 +492,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="269" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -501,7 +501,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="117" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="269" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -510,7 +510,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="269" y="136" width="16" height="16" rx="2" fill="#FFD45C">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -519,7 +519,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="269" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -528,7 +528,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="269" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="269" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -546,7 +546,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="288" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="288" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -555,7 +555,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="288" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="288" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -573,7 +573,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="288" y="136" width="16" height="16" rx="2" fill="#FFD45C">
+            <rect x="288" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -609,7 +609,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.72s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="307" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="307" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -618,7 +618,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.72s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="307" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="307" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -627,7 +627,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.72s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="307" y="117" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="307" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -645,7 +645,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.72s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="307" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="307" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -672,7 +672,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.80s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="326" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="326" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -690,7 +690,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.80s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="326" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="326" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -708,7 +708,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.80s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="326" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="326" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -735,7 +735,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.88s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="345" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="345" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -753,7 +753,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.88s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="345" y="117" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="345" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -771,7 +771,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="0.88s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="345" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="345" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1113,7 +1113,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="459" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="459" y="79" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1167,7 +1167,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="478" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="478" y="60" width="16" height="16" rx="2" fill="#FF8A3D">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1176,7 +1176,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.44s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="478" y="79" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="478" y="79" width="16" height="16" rx="2" fill="#FF8A3D">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1230,7 +1230,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.44s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="497" y="60" width="16" height="16" rx="2" fill="#FF8A3D">
+            <rect x="497" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1239,7 +1239,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="497" y="79" width="16" height="16" rx="2" fill="#FF8A3D">
+            <rect x="497" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1248,7 +1248,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="497" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="497" y="98" width="16" height="16" rx="2" fill="#FF8A3D">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1257,7 +1257,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="497" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="497" y="117" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1266,7 +1266,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="497" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="497" y="136" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1311,7 +1311,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="98" width="16" height="16" rx="2" fill="#FF8A3D">
+            <rect x="516" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1320,7 +1320,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="516" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1329,7 +1329,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="516" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1338,7 +1338,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="516" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1347,7 +1347,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="516" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="516" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1365,7 +1365,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="535" y="79" width="16" height="16" rx="2" fill="#FFD45C">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1383,7 +1383,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="117" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="535" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1392,7 +1392,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="535" y="136" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1401,7 +1401,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="535" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1410,7 +1410,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="535" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="535" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1428,7 +1428,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="554" y="79" width="16" height="16" rx="2" fill="#FFD45C">
+            <rect x="554" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1437,7 +1437,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="554" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="554" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1446,7 +1446,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="554" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="554" y="117" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1455,7 +1455,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="554" y="136" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="554" y="136" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1482,7 +1482,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="573" y="60" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1491,7 +1491,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="573" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1500,7 +1500,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="573" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1509,7 +1509,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="117" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="573" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1518,7 +1518,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="136" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="573" y="136" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1536,7 +1536,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="573" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="573" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1545,7 +1545,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="60" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="592" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1554,7 +1554,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="592" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1563,7 +1563,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="592" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1572,7 +1572,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="117" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="592" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1581,7 +1581,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="592" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1599,7 +1599,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="1.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="592" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="592" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1644,7 +1644,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="611" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="611" y="136" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1653,7 +1653,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="611" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="611" y="155" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1680,7 +1680,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="630" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="630" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1689,7 +1689,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="630" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="630" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1707,7 +1707,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="630" y="136" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="630" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1716,7 +1716,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="630" y="155" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="630" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1734,7 +1734,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="649" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="649" y="60" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1743,7 +1743,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="649" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="649" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1752,7 +1752,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="649" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="649" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1779,7 +1779,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="649" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="649" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1797,7 +1797,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.16s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="668" y="60" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="668" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1806,7 +1806,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="668" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="668" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1815,7 +1815,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="668" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="668" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1860,7 +1860,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.24s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="687" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="687" y="60" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1878,7 +1878,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="687" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="687" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1887,7 +1887,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="687" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="687" y="117" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1923,7 +1923,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.32s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="706" y="60" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="706" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1941,7 +1941,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="706" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="706" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -1950,7 +1950,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.40s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="706" y="117" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="706" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2040,7 +2040,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="725" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="725" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2049,7 +2049,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.48s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="744" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="744" y="60" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2058,7 +2058,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="744" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="744" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2076,7 +2076,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="744" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="744" y="117" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2085,7 +2085,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.56s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="744" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="744" y="136" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2121,7 +2121,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="763" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="763" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2130,7 +2130,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="763" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="763" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2139,7 +2139,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="763" y="117" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="763" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2148,7 +2148,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="763" y="136" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="763" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2166,7 +2166,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="763" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="763" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2175,7 +2175,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.64s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="782" y="60" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="782" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2193,7 +2193,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.72s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="782" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="782" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2319,7 +2319,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.88s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="820" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="820" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2346,7 +2346,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.88s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="820" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="820" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2382,7 +2382,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.96s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="839" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="839" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2391,7 +2391,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.96s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="839" y="117" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="839" y="117" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2400,7 +2400,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.96s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="839" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="839" y="136" width="16" height="16" rx="2" fill="#FFD45C">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2409,7 +2409,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="2.96s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="839" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="839" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2436,7 +2436,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="858" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="858" y="79" width="16" height="16" rx="2" fill="#8FD694">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2445,7 +2445,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="858" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="858" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2454,7 +2454,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="858" y="117" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="858" y="117" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2463,7 +2463,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.04s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="858" y="136" width="16" height="16" rx="2" fill="#FFD45C">
+            <rect x="858" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2499,7 +2499,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.12s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="877" y="79" width="16" height="16" rx="2" fill="#8FD694">
+            <rect x="877" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2625,7 +2625,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.28s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="915" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="915" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2661,7 +2661,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.28s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="915" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="915" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2679,7 +2679,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.28s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="934" y="60" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="934" y="60" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2688,7 +2688,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="934" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="934" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2697,7 +2697,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="934" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="934" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2733,7 +2733,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="934" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="934" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2742,7 +2742,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.36s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="953" y="60" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="953" y="60" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2751,7 +2751,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.44s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="953" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="953" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2760,7 +2760,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.44s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="953" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="953" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2787,7 +2787,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.44s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="953" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="953" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2823,7 +2823,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="972" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="972" y="98" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2859,7 +2859,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.52s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="972" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="972" y="174" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2877,7 +2877,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="991" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="991" y="79" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2886,7 +2886,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="991" y="98" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="991" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2904,7 +2904,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="991" y="136" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="991" y="136" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2913,7 +2913,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.60s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="991" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="991" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2940,7 +2940,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1010" y="79" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="1010" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2967,7 +2967,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1010" y="136" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="1010" y="136" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2976,7 +2976,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1010" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="1010" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -2985,7 +2985,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.68s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1010" y="174" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="1010" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3012,7 +3012,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1029" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1029" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3039,7 +3039,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1029" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1029" y="155" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3048,7 +3048,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.76s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1029" y="174" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1029" y="174" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3075,7 +3075,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1048" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="1048" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3102,7 +3102,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1048" y="155" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="1048" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3111,7 +3111,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.84s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1048" y="174" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="1048" y="174" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3129,7 +3129,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1067" y="79" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1067" y="79" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3138,7 +3138,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1067" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1067" y="98" width="16" height="16" rx="2" fill="#4C7A38">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3165,7 +3165,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="3.92s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1067" y="155" width="16" height="16" rx="2" fill="#1C1E22">
+            <rect x="1067" y="155" width="16" height="16" rx="2" fill="#2E4429">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3192,7 +3192,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="4.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1086" y="79" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="1086" y="79" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3201,7 +3201,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="4.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1086" y="98" width="16" height="16" rx="2" fill="#4C7A38">
+            <rect x="1086" y="98" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3228,7 +3228,7 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="4.00s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1086" y="155" width="16" height="16" rx="2" fill="#2E4429">
+            <rect x="1086" y="155" width="16" height="16" rx="2" fill="#1C1E22">
               
               
               <animateTransform attributeName="transform" type="translate"
@@ -3309,74 +3309,20 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
                 dur="16s" begin="4.08s" repeatCount="indefinite"/>
             </rect>
 
-            <rect x="1124" y="60" width="16" height="16" rx="2" fill="#1C1E22">
-              
+            <rect x="1124" y="60" width="16" height="16" rx="2" fill="#2E4429">
+              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
               
               <animateTransform attributeName="transform" type="translate"
                 values="0,-76;0,0;0,4;0,0;0,0;0,300;0,-76"
                 keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
                 dur="16s" begin="4.16s" repeatCount="indefinite"/>
             </rect>
-
-            <rect x="1124" y="79" width="16" height="16" rx="2" fill="#1C1E22">
-              
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-95;0,0;0,4;0,0;0,0;0,300;0,-95"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
-
-            <rect x="1124" y="98" width="16" height="16" rx="2" fill="#1C1E22">
-              
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-114;0,0;0,4;0,0;0,0;0,300;0,-114"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
-
-            <rect x="1124" y="117" width="16" height="16" rx="2" fill="#1C1E22">
-              
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-133;0,0;0,4;0,0;0,0;0,300;0,-133"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
-
-            <rect x="1124" y="136" width="16" height="16" rx="2" fill="#1C1E22">
-              
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-152;0,0;0,4;0,0;0,0;0,300;0,-152"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
-
-            <rect x="1124" y="155" width="16" height="16" rx="2" fill="#1C1E22">
-              
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-171;0,0;0,4;0,0;0,0;0,300;0,-171"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
-
-            <rect x="1124" y="174" width="16" height="16" rx="2" fill="#1C1E22">
-              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
-              
-              <animateTransform attributeName="transform" type="translate"
-                values="0,-190;0,0;0,4;0,0;0,0;0,300;0,-190"
-                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
-                dur="16s" begin="4.16s" repeatCount="indefinite"/>
-            </rect>
     <rect x="-871" y="60" width="1007" height="133" fill="url(#grid_sweep)" opacity="0.15">
       <animate attributeName="x" values="-871;1143" dur="16s" repeatCount="indefinite"/>
     </rect>
-        <rect x="131" y="87" width="130" height="22" rx="4" fill="#FFD45C" opacity="0.95"/>
-        <text x="196" y="102" font-family="monospace" font-size="11" fill="#0F1012" text-anchor="middle">69 contributions · 2025-12-17</text>
-        <line x1="144" y1="109" x2="144" y2="117" stroke="#FFD45C" stroke-width="1.5"/>
+        <rect x="473" y="49" width="130" height="22" rx="4" fill="#FFD45C" opacity="0.95"/>
+        <text x="538" y="64" font-family="monospace" font-size="11" fill="#0F1012" text-anchor="middle">31 contributions · 2026-04-27</text>
+        <line x1="486" y1="71" x2="486" y2="79" stroke="#FFD45C" stroke-width="1.5"/>
     <line x1="136" y1="28" x2="1143" y2="28" stroke="#26292E" stroke-width="4"/>
     <g transform="translate(126,0)">
       
