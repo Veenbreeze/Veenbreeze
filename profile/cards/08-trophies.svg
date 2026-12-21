@@ -25,12 +25,12 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <!-- Base -->
           <rect x="52" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
           <!-- Rank text -->
-          <text x="80" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">355</text>
+          <text x="80" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">304</text>
           <!-- Label -->
           <text x="80" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Commits</text>
           <!-- Progress bar -->
           <rect x="25" y="205" width="110" height="6" rx="3" fill="#26292E"/>
-          <rect x="25" y="205" width="78" height="6" rx="3" fill="#C0C0C0"/>
+          <rect x="25" y="205" width="66" height="6" rx="3" fill="#C0C0C0"/>
           <!-- Spotlight -->
           <ellipse cx="80" cy="250" rx="40" ry="8" fill="#C0C0C0" opacity="0.07"/>
           <defs>
@@ -78,30 +78,30 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
         <!-- Trophy 3: PRs -->
         <g transform="translate(0,0)">
           <!-- Cup body -->
-          <ellipse cx="428" cy="130" rx="38" ry="12" fill="#C0C0C0" opacity="0.3"/>
+          <ellipse cx="428" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
           <rect x="398" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_2)"/>
-          <ellipse cx="428" cy="90" rx="30" ry="8" fill="#C0C0C0" opacity="0.8"/>
+          <ellipse cx="428" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
           <!-- Handles -->
-          <path d="M398,100 Q378,110 398,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
-          <path d="M458,100 Q478,110 458,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M398,100 Q378,110 398,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M458,100 Q478,110 458,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
           <!-- Stem -->
-          <rect x="422" y="135" width="12" height="25" fill="#C0C0C0" opacity="0.7"/>
+          <rect x="422" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
           <!-- Base -->
-          <rect x="400" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
+          <rect x="400" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
           <!-- Rank text -->
-          <text x="428" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">61</text>
+          <text x="428" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">39</text>
           <!-- Label -->
           <text x="428" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">PRs</text>
           <!-- Progress bar -->
           <rect x="373" y="205" width="110" height="6" rx="3" fill="#26292E"/>
-          <rect x="373" y="205" width="67" height="6" rx="3" fill="#C0C0C0"/>
+          <rect x="373" y="205" width="42" height="6" rx="3" fill="#CD7F32"/>
           <!-- Spotlight -->
-          <ellipse cx="428" cy="250" rx="40" ry="8" fill="#C0C0C0" opacity="0.07"/>
+          <ellipse cx="428" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
           <defs>
             <linearGradient id="trophy_grad_2" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#C0C0C0" stop-opacity="0.6"/>
-              <stop offset="40%" stop-color="#C0C0C0" stop-opacity="1"/>
-              <stop offset="100%" stop-color="#C0C0C0" stop-opacity="0.5"/>
+              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
               <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="0.8s" repeatCount="indefinite"/>
             </linearGradient>
           </defs>
@@ -185,12 +185,12 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <!-- Base -->
           <rect x="922" y="158" width="56" height="10" rx="4" fill="#A29C94" opacity="0.8"/>
           <!-- Rank text -->
-          <text x="950" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">3</text>
+          <text x="950" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">1</text>
           <!-- Label -->
           <text x="950" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Issues</text>
           <!-- Progress bar -->
           <rect x="895" y="205" width="110" height="6" rx="3" fill="#26292E"/>
-          <rect x="895" y="205" width="3" height="6" rx="3" fill="#A29C94"/>
+          <rect x="895" y="205" width="1" height="6" rx="3" fill="#A29C94"/>
           <!-- Spotlight -->
           <ellipse cx="950" cy="250" rx="40" ry="8" fill="#A29C94" opacity="0.07"/>
           <defs>

@@ -21,15 +21,15 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <animate attributeName="width" values="0;350" dur="1.5s"
             begin="0.0s" fill="freeze"/>
         </rect>
-        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">355</text>
+        <text x="453" y="72" font-family="monospace" font-size="13" fill="#F3EEE6">304</text>
 
         <text x="30" y="118" font-family="monospace" font-size="13" fill="#A29C94">PRs</text>
         <rect x="95" y="104" width="0" height="20" rx="4" fill="#FFD45C">
           
-          <animate attributeName="width" values="0;60" dur="1.5s"
+          <animate attributeName="width" values="0;44" dur="1.5s"
             begin="0.2s" fill="freeze"/>
         </rect>
-        <text x="163" y="118" font-family="monospace" font-size="13" fill="#F3EEE6">61</text>
+        <text x="147" y="118" font-family="monospace" font-size="13" fill="#F3EEE6">39</text>
 
         <text x="30" y="164" font-family="monospace" font-size="13" fill="#A29C94">Issues</text>
         <rect x="95" y="150" width="0" height="20" rx="4" fill="#8FD694">
@@ -37,31 +37,31 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
           <animate attributeName="width" values="0;4" dur="1.5s"
             begin="0.4s" fill="freeze"/>
         </rect>
-        <text x="107" y="164" font-family="monospace" font-size="13" fill="#F3EEE6">3</text>
+        <text x="107" y="164" font-family="monospace" font-size="13" fill="#F3EEE6">1</text>
 
         <text x="30" y="210" font-family="monospace" font-size="13" fill="#A29C94">Stars</text>
         <rect x="95" y="196" width="0" height="20" rx="4" fill="#FF9EB1">
           
-          <animate attributeName="width" values="0;16" dur="1.5s"
+          <animate attributeName="width" values="0;19" dur="1.5s"
             begin="0.6000000000000001s" fill="freeze"/>
         </rect>
-        <text x="119" y="210" font-family="monospace" font-size="13" fill="#F3EEE6">17</text>
+        <text x="122" y="210" font-family="monospace" font-size="13" fill="#F3EEE6">17</text>
 
         <text x="30" y="256" font-family="monospace" font-size="13" fill="#A29C94">Repos</text>
         <rect x="95" y="242" width="0" height="20" rx="4" fill="#FF8A3D">
           
-          <animate attributeName="width" values="0;43" dur="1.5s"
+          <animate attributeName="width" values="0;50" dur="1.5s"
             begin="0.8s" fill="freeze"/>
         </rect>
-        <text x="146" y="256" font-family="monospace" font-size="13" fill="#F3EEE6">44</text>
+        <text x="153" y="256" font-family="monospace" font-size="13" fill="#F3EEE6">44</text>
 
         <text x="30" y="302" font-family="monospace" font-size="13" fill="#A29C94">Contrib</text>
         <rect x="95" y="288" width="0" height="20" rx="4" fill="#FFD45C">
           
-          <animate attributeName="width" values="0;4" dur="1.5s"
+          <animate attributeName="width" values="0;5" dur="1.5s"
             begin="1.0s" fill="freeze"/>
         </rect>
-        <text x="107" y="302" font-family="monospace" font-size="13" fill="#F3EEE6">5</text>
+        <text x="108" y="302" font-family="monospace" font-size="13" fill="#F3EEE6">5</text>
     <g transform="translate(530,160)">
       <circle r="55" fill="url(#coin_grad)" stroke="#FFD45C" stroke-width="3"/>
       <circle r="45" fill="none" stroke="#FFD45C" stroke-width="1" opacity="0.4"/>
