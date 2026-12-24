@@ -10,31 +10,31 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
     
   </defs>
   <rect width="630" height="320" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1.5"/>
-  <text x="315" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Most Used Languages</text><path d="M 220.00 45.00 A 120 120 0 1 1 115.32 223.67 L 160.68 198.25 A 68 68 0 1 0 220.00 97.00 Z" fill="#FF8A3D" opacity="0">
+  <text x="315" y="30" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Most Used Languages</text><path d="M 220.00 45.00 A 120 120 0 1 1 119.74 230.95 L 163.19 202.37 A 68 68 0 1 0 220.00 97.00 Z" fill="#FF8A3D" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.0s" fill="freeze"/></path>
-<path d="M 115.32 223.67 A 120 120 0 0 1 112.78 111.11 L 159.24 134.46 A 68 68 0 0 0 160.68 198.25 Z" fill="#FFD45C" opacity="0">
+<path d="M 119.74 230.95 A 120 120 0 0 1 108.54 120.53 L 156.84 139.80 A 68 68 0 0 0 163.19 202.37 Z" fill="#FFD45C" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.3s" fill="freeze"/></path>
-<path d="M 112.78 111.11 A 120 120 0 0 1 170.88 55.51 L 192.17 102.96 A 68 68 0 0 0 159.24 134.46 Z" fill="#8FD694" opacity="0">
+<path d="M 108.54 120.53 A 120 120 0 0 1 168.64 56.54 L 190.90 103.54 A 68 68 0 0 0 156.84 139.80 Z" fill="#8FD694" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.6s" fill="freeze"/></path>
-<path d="M 170.88 55.51 A 120 120 0 0 1 189.70 48.89 L 202.83 99.20 A 68 68 0 0 0 192.17 102.96 Z" fill="#FF9EB1" opacity="0">
+<path d="M 168.64 56.54 A 120 120 0 0 1 187.05 49.61 L 201.33 99.61 A 68 68 0 0 0 190.90 103.54 Z" fill="#FF9EB1" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.8999999999999999s" fill="freeze"/></path>
-<path d="M 189.70 48.89 A 120 120 0 0 1 201.66 46.41 L 209.61 97.80 A 68 68 0 0 0 202.83 99.20 Z" fill="#A29C94" opacity="0">
+<path d="M 187.05 49.61 A 120 120 0 0 1 201.86 46.38 L 209.72 97.78 A 68 68 0 0 0 201.33 99.61 Z" fill="#A29C94" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.2s" fill="freeze"/></path>
-<path d="M 201.66 46.41 A 120 120 0 0 1 205.64 45.86 L 211.86 97.49 A 68 68 0 0 0 209.61 97.80 Z" fill="#6B8FA3" opacity="0">
+<path d="M 201.86 46.38 A 120 120 0 0 1 205.77 45.85 L 211.94 97.48 A 68 68 0 0 0 209.72 97.78 Z" fill="#6B8FA3" opacity="0">
           <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.5s" fill="freeze"/></path>
     <text x="220" y="157" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="middle">top lang</text>
     <text x="220" y="179" font-family="monospace" font-size="16" font-weight="bold" fill="#F3EEE6" text-anchor="middle">Python</text>
         <rect x="390" y="66" width="14" height="14" rx="3" fill="#FF8A3D"/>
         <text x="412" y="80" font-family="monospace" font-size="14" fill="#F3EEE6">Python</text>
-        <text x="590" y="80" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">67%</text>
+        <text x="590" y="80" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">66%</text>
 
         <rect x="390" y="104" width="14" height="14" rx="3" fill="#FFD45C"/>
         <text x="412" y="118" font-family="monospace" font-size="14" fill="#F3EEE6">TypeScript</text>
-        <text x="590" y="118" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">16%</text>
+        <text x="590" y="118" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">15%</text>
 
         <rect x="390" y="142" width="14" height="14" rx="3" fill="#8FD694"/>
         <text x="412" y="156" font-family="monospace" font-size="14" fill="#F3EEE6">JavaScript</text>
-        <text x="590" y="156" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">11%</text>
+        <text x="590" y="156" font-family="monospace" font-size="13" fill="#A29C94" text-anchor="end">12%</text>
 
         <rect x="390" y="180" width="14" height="14" rx="3" fill="#FF9EB1"/>
         <text x="412" y="194" font-family="monospace" font-size="14" fill="#F3EEE6">HTML</text>
