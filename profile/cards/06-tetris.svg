@@ -3319,10 +3319,19 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
             </rect>
 
             <rect x="1124" y="79" width="16" height="16" rx="2" fill="#1C1E22">
-              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+              
               
               <animateTransform attributeName="transform" type="translate"
                 values="0,-95;0,0;0,4;0,0;0,0;0,300;0,-95"
+                keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
+                dur="16s" begin="4.16s" repeatCount="indefinite"/>
+            </rect>
+
+            <rect x="1124" y="98" width="16" height="16" rx="2" fill="#1C1E22">
+              <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+              
+              <animateTransform attributeName="transform" type="translate"
+                values="0,-114;0,0;0,4;0,0;0,0;0,300;0,-114"
                 keyTimes="0;0.04;0.055;0.07;0.72;0.82;1"
                 dur="16s" begin="4.16s" repeatCount="indefinite"/>
             </rect>
