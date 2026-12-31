@@ -58,10 +58,10 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
         <text x="30" y="302" font-family="monospace" font-size="13" fill="#A29C94">Contrib</text>
         <rect x="95" y="288" width="0" height="20" rx="4" fill="#FFD45C">
           
-          <animate attributeName="width" values="0;5" dur="1.5s"
+          <animate attributeName="width" values="0;4" dur="1.5s"
             begin="1.0s" fill="freeze"/>
         </rect>
-        <text x="108" y="302" font-family="monospace" font-size="13" fill="#F3EEE6">5</text>
+        <text x="107" y="302" font-family="monospace" font-size="13" fill="#F3EEE6">4</text>
     <g transform="translate(530,160)">
       <circle r="55" fill="url(#coin_grad)" stroke="#FFD45C" stroke-width="3"/>
       <circle r="45" fill="none" stroke="#FFD45C" stroke-width="1" opacity="0.4"/>
