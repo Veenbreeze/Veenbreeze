@@ -206,30 +206,30 @@ text{font-family:'Fragment Mono',monospace}.display{font-family:'Bricolage Grote
         <!-- Trophy 7: Years -->
         <g transform="translate(0,0)">
           <!-- Cup body -->
-          <ellipse cx="1124" cy="130" rx="38" ry="12" fill="#CD7F32" opacity="0.3"/>
+          <ellipse cx="1124" cy="130" rx="38" ry="12" fill="#C0C0C0" opacity="0.3"/>
           <rect x="1094" y="90" width="60" height="45" rx="8" fill="url(#trophy_grad_6)"/>
-          <ellipse cx="1124" cy="90" rx="30" ry="8" fill="#CD7F32" opacity="0.8"/>
+          <ellipse cx="1124" cy="90" rx="30" ry="8" fill="#C0C0C0" opacity="0.8"/>
           <!-- Handles -->
-          <path d="M1094,100 Q1074,110 1094,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
-          <path d="M1154,100 Q1174,110 1154,120" fill="none" stroke="#CD7F32" stroke-width="4" stroke-linecap="round"/>
+          <path d="M1094,100 Q1074,110 1094,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M1154,100 Q1174,110 1154,120" fill="none" stroke="#C0C0C0" stroke-width="4" stroke-linecap="round"/>
           <!-- Stem -->
-          <rect x="1118" y="135" width="12" height="25" fill="#CD7F32" opacity="0.7"/>
+          <rect x="1118" y="135" width="12" height="25" fill="#C0C0C0" opacity="0.7"/>
           <!-- Base -->
-          <rect x="1096" y="158" width="56" height="10" rx="4" fill="#CD7F32" opacity="0.8"/>
+          <rect x="1096" y="158" width="56" height="10" rx="4" fill="#C0C0C0" opacity="0.8"/>
           <!-- Rank text -->
-          <text x="1124" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">2</text>
+          <text x="1124" y="118" font-family="monospace" font-size="18" font-weight="bold" fill="#0F1012" text-anchor="middle">3</text>
           <!-- Label -->
           <text x="1124" y="195" font-family="monospace" font-size="12" fill="#F3EEE6" text-anchor="middle">Years</text>
           <!-- Progress bar -->
           <rect x="1069" y="205" width="110" height="6" rx="3" fill="#26292E"/>
-          <rect x="1069" y="205" width="44" height="6" rx="3" fill="#CD7F32"/>
+          <rect x="1069" y="205" width="66" height="6" rx="3" fill="#C0C0C0"/>
           <!-- Spotlight -->
-          <ellipse cx="1124" cy="250" rx="40" ry="8" fill="#CD7F32" opacity="0.07"/>
+          <ellipse cx="1124" cy="250" rx="40" ry="8" fill="#C0C0C0" opacity="0.07"/>
           <defs>
             <linearGradient id="trophy_grad_6" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#CD7F32" stop-opacity="0.6"/>
-              <stop offset="40%" stop-color="#CD7F32" stop-opacity="1"/>
-              <stop offset="100%" stop-color="#CD7F32" stop-opacity="0.5"/>
+              <stop offset="0%" stop-color="#C0C0C0" stop-opacity="0.6"/>
+              <stop offset="40%" stop-color="#C0C0C0" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#C0C0C0" stop-opacity="0.5"/>
               <animateTransform attributeName="gradientTransform" type="translate" values="-1,0;1,0;-1,0" dur="3s" begin="2.4000000000000004s" repeatCount="indefinite"/>
             </linearGradient>
           </defs>
